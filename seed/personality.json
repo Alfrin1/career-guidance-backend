@@ -1,0 +1,6402 @@
+[
+  {
+    "_id": "ObjectId('q1')",
+    "questionText": "When faced with a difficult problem, I prefer to…",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Analyze it from multiple angles to find the logical solution.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Brainstorm creative and unconventional solutions.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Look for a solution that provides the best return on investment.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Discuss the problem with others to get their perspectives.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 4
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q2')",
+    "questionText": "I am most energized by...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Working alone on a complex puzzle or project.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Being in a group, collaborating and sharing ideas.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Achieving a well-defined goal or milestone.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Expressing myself through a creative medium.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 2
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q3')",
+    "questionText": "When I need to make a decision, I usually rely on...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Logic and factual data.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "My intuition and feelings.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "What is most practical and efficient.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "The advice of trusted people around me.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 4
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q4')",
+    "questionText": "I'm most comfortable in an environment that is...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Structured and predictable.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 4
+          },
+          {
+            "streamName": "Commerce",
+            "points": 5
+          }
+        ]
+      },
+      {
+        "text": "Dynamic and fast-paced.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Collaborative and social.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Focused on research and discovery.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 2
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q5')",
+    "questionText": "I am most motivated by...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "The opportunity to innovate and create.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "The challenge of solving a complex problem.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "The potential for career growth and financial success.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Making a positive impact on others.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 4
+          },
+          {
+            "streamName": "Commerce",
+            "points": 2
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q6')",
+    "questionText": "When giving a presentation, I focus on...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "The aesthetics and emotional appeal of my slides.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "The logical flow and accuracy of my data.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Persuading the audience to take a specific action.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Telling a compelling story to engage the audience.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q7')",
+    "questionText": "I am most likely to be found doing...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Creating art or music.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Solving a scientific or mathematical puzzle.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Developing a business plan or strategy.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Learning about a new subject.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 4
+          },
+          {
+            "streamName": "Arts",
+            "points": 4
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q8')",
+    "questionText": "I prefer to take risks that are...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Calculated and based on data.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Spontaneous and exciting.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Necessary for a scientific breakthrough.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Related to social or emotional growth.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 4
+          },
+          {
+            "streamName": "Science",
+            "points": 2
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q9')",
+    "questionText": "I am most comfortable when I...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Have a clear plan and a detailed schedule.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Can work without strict deadlines or rules.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Am surrounded by a variety of new ideas and concepts.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 4
+          },
+          {
+            "streamName": "Arts",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Am able to lead and delegate tasks to others.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q10')",
+    "questionText": "I'm more likely to admire a person who...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Has built a successful business empire.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Has made a significant scientific discovery.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Is a renowned artist or musician.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Has a charismatic personality and inspires others.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 4
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q11')",
+    "questionText": "My biggest strength in a team setting is...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Keeping everyone organized and on schedule.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Providing the research and data needed to make decisions.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Coming up with original and creative ideas.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Ensuring everyone feels heard and the team works together smoothly.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 4
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q12')",
+    "questionText": "I am most likely to spend my free time...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Reading about a new scientific discovery or technology.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Attending a concert or visiting an art gallery.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Networking with new people at a social event.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Working on a personal project.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 4
+          },
+          {
+            "streamName": "Arts",
+            "points": 4
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q13')",
+    "questionText": "When giving feedback to a colleague, I focus on...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Specific data and logical reasoning to support my points.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "How their work impacts the overall team and its goals.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "The emotional and interpersonal aspects of their work.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Providing clear, actionable steps for improvement.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q14')",
+    "questionText": "I am most likely to learn a new skill by...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Taking a formal course or structured program.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Experimenting and trying things on my own.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Finding a mentor to guide me.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Reading books and articles on the subject.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q15')",
+    "questionText": "I'm more likely to be known for my...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Ability to communicate and connect with others.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Logical and analytical thinking.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Strong leadership and decision-making skills.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Creativity and unique perspective.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 2
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q16')",
+    "questionText": "When managing a project, my main focus is on...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Ensuring the project stays within budget and on time.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Making sure the final product is of the highest quality.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Fostering a positive and collaborative team environment.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Creating something truly innovative and unique.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q17')",
+    "questionText": "I am most interested in a career that involves...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Analyzing data and solving complex problems.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Leading people and managing resources.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Creating something new and original.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Helping people and serving the community.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 4
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q18')",
+    "questionText": "I prefer to work on tasks that are...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Well-defined and have a clear objective.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Open-ended and allow for creativity.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Challenging and require a strategic approach.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Collaborative and require teamwork.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 4
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q19')",
+    "questionText": "I get the most satisfaction from...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Completing a complex calculation or analysis.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Seeing a creative project come to life.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Negotiating a deal that benefits everyone involved.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Teaching a new skill to someone else.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 4
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q20')",
+    "questionText": "I am a person who enjoys...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Leading a team to achieve a shared goal.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Investigating the details of a problem.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Working with abstract concepts and theories.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 4
+          },
+          {
+            "streamName": "Arts",
+            "points": 5
+          }
+        ]
+      },
+      {
+        "text": "Organizing events and social gatherings.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 4
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q21')",
+    "questionText": "I am most likely to be described as...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "A meticulous and detail-oriented person.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "An imaginative and expressive person.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "A practical and results-driven person.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "A calm and patient person.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 4
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q22')",
+    "questionText": "I would rather...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Work on a project that benefits the community.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Build a new piece of technology.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Manage a team to achieve a business goal.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Create an innovative marketing campaign.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 4
+          },
+          {
+            "streamName": "Arts",
+            "points": 5
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q23')",
+    "questionText": "My approach to a new challenge is to...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Break it down into small, manageable steps.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Look for the most efficient way to achieve the goal.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Come up with a completely new and creative way to solve it.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Seek input and ideas from a diverse group of people.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 4
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q24')",
+    "questionText": "When I am in a new social situation, I...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Prefer to observe and listen before speaking.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 4
+          },
+          {
+            "streamName": "Arts",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Easily strike up conversations with strangers.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Look for people who share my professional interests.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Look for opportunities to lead or organize an activity.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 4
+          },
+          {
+            "streamName": "Arts",
+            "points": 4
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q25')",
+    "questionText": "I am most effective when I can...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Work independently and have full control of my tasks.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Collaborate closely with a team.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Be in a position of authority and decision-making.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Bring my unique creative vision to a project.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 2
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q26')",
+    "questionText": "I am a person who enjoys...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Planning and organizing events for others.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Conducting experiments and research.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Writing stories or composing music.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Analyzing market trends and financial data.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q27')",
+    "questionText": "I am most likely to handle a conflict by...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Finding a diplomatic solution that respects everyone's feelings.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Using a logical and rational approach to resolve it.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Stepping in and taking charge to get the situation under control.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Avoiding direct confrontation and hoping it resolves itself.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 2
+          },
+          {
+            "streamName": "Arts",
+            "points": 2
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q28')",
+    "questionText": "I prefer to take a vacation that is...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Action-packed and involves a lot of sightseeing.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Relaxing and allows for quiet contemplation.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 4
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Focused on learning about a new culture or subject.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "A blend of new experiences and familiar comforts.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 3
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q29')",
+    "questionText": "When giving feedback to a supervisor, I am...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Direct and provide specific examples.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Considerate of their feelings and use a soft approach.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Focused on how their decisions impact the team's efficiency.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 4
+          },
+          {
+            "streamName": "Commerce",
+            "points": 5
+          }
+        ]
+      },
+      {
+        "text": "More likely to express my opinion in writing than in person.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 3
+          },
+          {
+            "streamName": "Arts",
+            "points": 2
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q30')",
+    "questionText": "I am most likely to start a new project by...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Creating a detailed outline and plan.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Jumping right in and figuring it out as I go.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Doing thorough research on the subject.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Discussing the project with others for ideas.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 4
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q31')",
+    "questionText": "I'm most comfortable with a job that requires...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Constant interaction with people.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Working with numbers and data.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Independent problem-solving.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Managing a team to meet targets.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q32')",
+    "questionText": "I am most effective when I am...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Under pressure with tight deadlines.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Given plenty of time to explore an idea.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "In a leadership position.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Focused on one task at a time.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 2
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q33')",
+    "questionText": "I enjoy managing my personal finances by...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Creating a detailed budget and tracking every expense.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Investing in high-risk, high-reward opportunities.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Using an app to track my spending automatically.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 4
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Not worrying about the small details and focusing on my financial goals.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 3
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q34')",
+    "questionText": "I am most likely to describe myself as a...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "A leader.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "An innovator.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 5
+          }
+        ]
+      },
+      {
+        "text": "A problem-solver.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "A people person.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q35')",
+    "questionText": "When giving instructions to others, I focus on...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "The overall vision and big picture.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "The detailed steps and procedures.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "The desired outcome and the importance of meeting it.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Making sure they understand the 'why' behind the task.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 4
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q36')",
+    "questionText": "I'm most likely to take on a task that is...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Highly structured and requires precision.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Creative and allows me to express my individuality.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Challenging and requires negotiation skills.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Collaborative and requires teamwork.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 4
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q37')",
+    "questionText": "I am most interested in...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "The latest scientific discoveries.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "The stock market and global economy.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "The latest trends in art, music, and film.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Understanding human behavior and psychology.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 4
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q38')",
+    "questionText": "When learning a new skill, I am most likely to...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Study the underlying principles and theory.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Learn by doing and experimenting.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Find a practical application for the skill immediately.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Join a group or class to learn with others.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 4
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q39')",
+    "questionText": "I am a person who...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Is always looking for a way to improve a process.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 5
+          }
+        ]
+      },
+      {
+        "text": "Is very sensitive to the emotions of others.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Enjoys managing a project from start to finish.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Prefers to work on a task that has a clear right and wrong answer.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q40')",
+    "questionText": "In a team meeting, I am most likely to...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Lead the discussion and ensure the team stays on track.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Listen to everyone's ideas and try to find a consensus.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Analyze the data and provide a logical recommendation.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Offer a new perspective that no one has considered.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q41')",
+    "questionText": "I am most likely to feel satisfied with my work when...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "I have created something beautiful and unique.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "I have solved a complex and challenging problem.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "I have exceeded my performance targets and goals.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "My work has a positive impact on the lives of others.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 4
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q42')",
+    "questionText": "I'm more likely to spend money on...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "A new gadget or piece of technology.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "An experience like a concert or a play.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "A course or workshop to learn a new skill.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 4
+          },
+          {
+            "streamName": "Arts",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "A product that improves my home or life efficiency.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q43')",
+    "questionText": "I am most likely to remember details about...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "A person's feelings and emotions during a conversation.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Facts and figures from a report.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "The names and positions of people I meet at an event.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "The order of events in a historical timeline.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 4
+          },
+          {
+            "streamName": "Arts",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q44')",
+    "questionText": "I am most likely to express myself through...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Art, writing, or music.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Logical arguments and debates.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Leading others and taking initiative.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Action and practical results.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 4
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q45')",
+    "questionText": "My biggest pet peeve is...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "People who are disorganized and unprepared.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "People who don't follow logical instructions.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "People who are inconsiderate of others' feelings.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Lack of creativity and original thought.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q46')",
+    "questionText": "I would rather have a job that provides...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "A clear path for career progression and promotion.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "The opportunity to discover something new.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "A flexible schedule and creative freedom.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "High salary and job security.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q47')",
+    "questionText": "I am a person who is most likely to be found...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Attending a business conference.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Reading a non-fiction book about a scientific topic.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Volunteering for a local charity.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Organizing a group trip for my friends.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 4
+          },
+          {
+            "streamName": "Arts",
+            "points": 4
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q48')",
+    "questionText": "When giving a compliment, I focus on...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Their character and personality.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Their logical thinking and problem-solving skills.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Their tangible achievements and results.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Their creative contributions and unique ideas.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q49')",
+    "questionText": "I am most likely to be seen as a...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Visionary.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Strategist.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Researcher.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Mediator.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q50')",
+    "questionText": "I am most comfortable with...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Following a clear set of instructions.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Having the freedom to define my own process.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Leading a team to a successful outcome.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Working on a task that is new and unfamiliar.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 4
+          },
+          {
+            "streamName": "Arts",
+            "points": 4
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q51')",
+    "questionText": "When I am in a professional setting, I prioritize...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Efficiency and productivity.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Collaboration and team harmony.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Accuracy and attention to detail.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Innovation and creativity.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q52')",
+    "questionText": "I am most likely to enjoy a hobby that involves...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Working with my hands to build something physical.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 4
+          },
+          {
+            "streamName": "Arts",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Artistic expression like painting or sculpting.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Playing team sports or games.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Learning about a new subject or skill.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q53')",
+    "questionText": "I am most likely to volunteer for a task that involves...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Organizing and managing a community project.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Solving a complex technical problem for a non-profit.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Leading a creative workshop for children.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Mentoring or teaching a new skill to others.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 4
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q54')",
+    "questionText": "When I'm faced with a new technology, my first thought is to...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Understand how it works and its underlying principles.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Figure out how I can use it to create something new.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Consider its market potential and business applications.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Share it with my friends and family.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 4
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q55')",
+    "questionText": "I am most likely to take on a task that is...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Highly challenging and requires a lot of research.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Creative and allows for artistic freedom.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Leadership-oriented and involves managing a team.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Data-driven and requires careful analysis.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q56')",
+    "questionText": "I'm most likely to solve a conflict by...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Finding a win-win solution that benefits both parties.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Understanding the emotional root of the conflict.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Presenting facts and data to show the logical solution.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Compromising to maintain peace and harmony.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 4
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q57')",
+    "questionText": "I would rather have a job that...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Requires me to work with a team.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Allows me to work independently.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Requires me to be a public figure.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Is always changing and requires me to adapt.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 4
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q58')",
+    "questionText": "I'm most likely to find success by...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Following a clear, well-defined career path.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Pioneering a new field or technology.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Building a strong network of contacts.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Creating my own unique opportunity.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q59')",
+    "questionText": "When I'm faced with a new creative project, my first step is to...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Plan out the project and create a timeline.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 4
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Gather inspiration and ideas from various sources.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Figure out the target audience and their needs.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Research the materials and techniques I'll need.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 2
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q60')",
+    "questionText": "I am most likely to be energized by...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "A good debate with a friend.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 4
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Solving a complex puzzle or riddle.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Achieving a personal goal.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Working on a collaborative project.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q61')",
+    "questionText": "I am a person who enjoys...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Reading about historical events and figures.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 4
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Keeping up with the latest business news.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Learning about new scientific theories.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Watching documentaries on different cultures.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q62')",
+    "questionText": "I am most likely to handle a setback by...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Analyzing what went wrong and making a new plan.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Seeking emotional support from friends and family.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Taking on a new challenge to get back on track.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Reflecting on the situation and finding a new perspective.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 4
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q63')",
+    "questionText": "I am most comfortable in a situation where I...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Can work independently without interruption.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Have a clear role and responsibilities.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Am surrounded by people who are open and expressive.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Have the freedom to be spontaneous.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 4
+          },
+          {
+            "streamName": "Commerce",
+            "points": 2
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q64')",
+    "questionText": "I am most likely to be seen as a...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Mediator.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Strategist.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Innovator.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 5
+          }
+        ]
+      },
+      {
+        "text": "Analyst.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q65')",
+    "questionText": "I am most motivated to learn a new skill if...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "It will help me advance my career.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "It is something I can use for a creative project.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "It is a complex and challenging subject.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "It will help me connect with new people.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 4
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q66')",
+    "questionText": "When I am faced with a deadline, I...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Work systematically and efficiently.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 5
+          }
+        ]
+      },
+      {
+        "text": "Work best under the pressure of a looming deadline.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 4
+          },
+          {
+            "streamName": "Arts",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Feel stressed and prefer to have more time.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 2
+          },
+          {
+            "streamName": "Science",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Focus on getting the most important parts done first.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q67')",
+    "questionText": "I am most likely to solve a problem by...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Consulting a subject matter expert.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Experimenting with different solutions.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Looking for the most cost-effective solution.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Finding a creative and unconventional solution.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 2
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q68')",
+    "questionText": "I am most comfortable in a team that is...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Highly collaborative and social.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Focused on results and efficiency.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Driven by data and research.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Encourages creativity and artistic expression.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 2
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q69')",
+    "questionText": "I am a person who enjoys...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Making a strong impression on others.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Gathering data and analyzing it.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Developing a plan for a project.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Working on a task that has a clear goal.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 4
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q70')",
+    "questionText": "I am a person who is good at...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Resolving conflicts between people.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Breaking down a complex problem into simple steps.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Negotiating a deal.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Coming up with new ideas on the spot.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q71')",
+    "questionText": "When I'm faced with a new project, my first question is...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "What is the budget and timeline?",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "What is the problem we are trying to solve?",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "What is the creative vision for this project?",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Who are the key stakeholders?",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 4
+          },
+          {
+            "streamName": "Arts",
+            "points": 4
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q72')",
+    "questionText": "I am most likely to be motivated by...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Praise and recognition for my work.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "The opportunity to learn something new.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "A monetary bonus or promotion.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "The satisfaction of a job well done.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 4
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q73')",
+    "questionText": "I am a person who enjoys...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Presenting my ideas to a large group.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Conducting research in a quiet environment.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Taking on a new challenge and seeing it through.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Expressing my creativity through art.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 2
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q74')",
+    "questionText": "I am most comfortable in a situation where I am...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "In control and making the decisions.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Working on a task that requires my full attention.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Collaborating with others.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Exploring new ideas and possibilities.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q75')",
+    "questionText": "I am most likely to solve a problem by...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Using a systematic and logical approach.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Thinking outside the box to find a creative solution.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Delegating parts of the problem to others.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Consulting with others for their insights.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 4
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q76')",
+    "questionText": "I am most likely to be inspired by...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "A powerful and moving speech.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "A new scientific breakthrough.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "A successful businessperson.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "A beautiful work of art or music.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 2
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q77')",
+    "questionText": "I am most comfortable in a work environment that is...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Strictly defined and organized.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Creative and allows for personal expression.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Team-oriented and collaborative.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 4
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Based on logical processes and data.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q78')",
+    "questionText": "I am a person who enjoys...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Leading a team to a successful outcome.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Conducting research and analysis.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Expressing my creativity through art.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Solving complex logical problems.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q79')",
+    "questionText": "I am most likely to take on a task that is...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Highly structured and requires attention to detail.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Creative and allows me to express my individuality.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Challenging and requires negotiation skills.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Collaborative and requires teamwork.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 4
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q80')",
+    "questionText": "I am most likely to be energized by...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "A good debate with a friend.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 4
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Solving a complex puzzle or riddle.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Achieving a personal goal.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Working on a collaborative project.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q81')",
+    "questionText": "I am a person who enjoys...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Reading about historical events and figures.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 4
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Keeping up with the latest business news.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Learning about new scientific theories.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Watching documentaries on different cultures.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q82')",
+    "questionText": "I am most likely to handle a setback by...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Analyzing what went wrong and making a new plan.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Seeking emotional support from friends and family.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Taking on a new challenge to get back on track.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Reflecting on the situation and finding a new perspective.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 4
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q83')",
+    "questionText": "I am most comfortable in a situation where I...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Can work independently without interruption.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Have a clear role and responsibilities.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Am surrounded by people who are open and expressive.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Have the freedom to be spontaneous.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 4
+          },
+          {
+            "streamName": "Commerce",
+            "points": 2
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q84')",
+    "questionText": "I am most likely to be seen as a...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Mediator.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Strategist.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Innovator.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 5
+          }
+        ]
+      },
+      {
+        "text": "Analyst.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q85')",
+    "questionText": "I am most motivated to learn a new skill if...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "It will help me advance my career.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "It is something I can use for a creative project.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "It is a complex and challenging subject.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "It will help me connect with new people.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 4
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q86')",
+    "questionText": "When I am faced with a deadline, I...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Work systematically and efficiently.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 5
+          }
+        ]
+      },
+      {
+        "text": "Work best under the pressure of a looming deadline.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 4
+          },
+          {
+            "streamName": "Arts",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Feel stressed and prefer to have more time.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 2
+          },
+          {
+            "streamName": "Science",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Focus on getting the most important parts done first.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q87')",
+    "questionText": "I am most likely to solve a problem by...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Consulting a subject matter expert.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Experimenting with different solutions.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Looking for the most cost-effective solution.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Finding a creative and unconventional solution.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 2
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q88')",
+    "questionText": "I am most comfortable in a team that is...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Highly collaborative and social.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Focused on results and efficiency.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Driven by data and research.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Encourages creativity and artistic expression.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 2
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q89')",
+    "questionText": "I am a person who enjoys...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Making a strong impression on others.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Gathering data and analyzing it.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Developing a plan for a project.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Working on a task that has a clear goal.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 4
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q90')",
+    "questionText": "I am a person who is good at...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Resolving conflicts between people.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Breaking down a complex problem into simple steps.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Negotiating a deal.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Coming up with new ideas on the spot.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q91')",
+    "questionText": "When I'm faced with a new project, my first question is...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "What is the budget and timeline?",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "What is the problem we are trying to solve?",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "What is the creative vision for this project?",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Who are the key stakeholders?",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 4
+          },
+          {
+            "streamName": "Arts",
+            "points": 4
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q92')",
+    "questionText": "I am most likely to be motivated by...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Praise and recognition for my work.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "The opportunity to learn something new.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "A monetary bonus or promotion.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "The satisfaction of a job well done.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 4
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q93')",
+    "questionText": "I am a person who enjoys...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Presenting my ideas to a large group.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Conducting research in a quiet environment.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Taking on a new challenge and seeing it through.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Expressing my creativity through art.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 2
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q94')",
+    "questionText": "I am most comfortable in a situation where I am...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "In control and making the decisions.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Working on a task that requires my full attention.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Collaborating with others.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Exploring new ideas and possibilities.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q95')",
+    "questionText": "I am most likely to solve a problem by...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Using a systematic and logical approach.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Thinking outside the box to find a creative solution.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Delegating parts of the problem to others.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Consulting with others for their insights.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 4
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q96')",
+    "questionText": "I am most likely to be inspired by...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "A powerful and moving speech.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "A new scientific breakthrough.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "A successful businessperson.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "A beautiful work of art or music.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 2
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q97')",
+    "questionText": "I am most comfortable in a work environment that is...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Strictly defined and organized.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Creative and allows for personal expression.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Team-oriented and collaborative.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 4
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Based on logical processes and data.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q98')",
+    "questionText": "I am a person who enjoys...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Leading a team to a successful outcome.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Conducting research and analysis.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Expressing my creativity through art.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Solving complex logical problems.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 3
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q99')",
+    "questionText": "I am most likely to take on a task that is...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "Highly structured and requires attention to detail.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Creative and allows me to express my individuality.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Challenging and requires negotiation skills.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Collaborative and requires teamwork.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 4
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  },
+  {
+    "_id": "ObjectId('q100')",
+    "questionText": "I am most likely to be energized by...",
+    "type": "personality",
+    "standard": "all",
+    "options": [
+      {
+        "text": "A good debate with a friend.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 4
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "text": "Solving a complex puzzle or riddle.",
+        "streamPoints": [
+          {
+            "streamName": "Science",
+            "points": 5
+          },
+          {
+            "streamName": "Arts",
+            "points": 2
+          }
+        ]
+      },
+      {
+        "text": "Achieving a personal goal.",
+        "streamPoints": [
+          {
+            "streamName": "Commerce",
+            "points": 5
+          },
+          {
+            "streamName": "Science",
+            "points": 3
+          }
+        ]
+      },
+      {
+        "text": "Working on a collaborative project.",
+        "streamPoints": [
+          {
+            "streamName": "Arts",
+            "points": 5
+          },
+          {
+            "streamName": "Commerce",
+            "points": 4
+          }
+        ]
+      }
+    ],
+    "correctAnswer": null,
+    "weight": 1,
+    "createdAt": "2025-09-06",
+    "updatedAt": "2025-09-06"
+  }
+]

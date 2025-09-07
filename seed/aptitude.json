@@ -1,0 +1,1451 @@
+[
+ 
+  {
+    "id": 1,
+    "questionText": "What is the SI unit of electric current?",
+    "standard": "10",
+    "relatedStreams": ["Science"],
+    "options": ["Volt", "Ohm", "Ampere", "Watt"],
+    "correctAnswer": "Ampere"
+  },
+  {
+    "id": 2,
+    "questionText": "Which of the following is an example of a chemical change?",
+    "standard": "10",
+    "relatedStreams": ["Science"],
+    "options": ["Melting of ice", "Boiling of water", "Burning of wood", "Magnetizing an iron rod"],
+    "correctAnswer": "Burning of wood"
+  },
+  {
+    "id": 3,
+    "questionText": "What is the powerhouse of the cell?",
+    "standard": "10",
+    "relatedStreams": ["Science"],
+    "options": ["Nucleus", "Mitochondria", "Ribosome", "Chloroplast"],
+    "correctAnswer": "Mitochondria"
+  },
+  {
+    "id": 4,
+    "questionText": "Which plant tissue is responsible for transporting water from roots to leaves?",
+    "standard": "10",
+    "relatedStreams": ["Science"],
+    "options": ["Phloem", "Parenchyma", "Collenchyma", "Xylem"],
+    "correctAnswer": "Xylem"
+  },
+  {
+    "id": 5,
+    "questionText": "What is the formula for calculating force?",
+    "standard": "10",
+    "relatedStreams": ["Science"],
+    "options": ["F = m/a", "F = m + a", "F = m * a", "F = m - a"],
+    "correctAnswer": "F = m * a"
+  },
+  {
+    "id": 6,
+    "questionText": "Which mirror is used as a rear-view mirror in vehicles?",
+    "standard": "10",
+    "relatedStreams": ["Science"],
+    "options": ["Concave mirror", "Plane mirror", "Convex mirror", "Parabolic mirror"],
+    "correctAnswer": "Convex mirror"
+  },
+  {
+    "id": 7,
+    "questionText": "What is the process of a solid turning directly into a gas called?",
+    "standard": "10",
+    "relatedStreams": ["Science"],
+    "options": ["Evaporation", "Sublimation", "Condensation", "Freezing"],
+    "correctAnswer": "Sublimation"
+  },
+  {
+    "id": 8,
+    "questionText": "The reaction between an acid and a base is known as what?",
+    "standard": "10",
+    "relatedStreams": ["Science"],
+    "options": ["Oxidation", "Reduction", "Neutralization", "Decomposition"],
+    "correctAnswer": "Neutralization"
+  },
+  {
+    "id": 9,
+    "questionText": "What is the unit of power?",
+    "standard": "10",
+    "relatedStreams": ["Science"],
+    "options": ["Joule", "Watt", "Newton", "Pascal"],
+    "correctAnswer": "Watt"
+  },
+  {
+    "id": 10,
+    "questionText": "In a food chain, which organisms are producers?",
+    "standard": "10",
+    "relatedStreams": ["Science"],
+    "options": ["Carnivores", "Herbivores", "Omnivores", "Plants"],
+    "correctAnswer": "Plants"
+  },
+  {
+    "id": 11,
+    "questionText": "What is the chemical symbol for gold?",
+    "standard": "10",
+    "relatedStreams": ["Science"],
+    "options": ["Ag", "Au", "Fe", "Hg"],
+    "correctAnswer": "Au"
+  },
+  {
+    "id": 12,
+    "questionText": "What is the function of the retina in the human eye?",
+    "standard": "10",
+    "relatedStreams": ["Science"],
+    "options": ["To focus light", "To protect the eye", "To detect light and color", "To produce tears"],
+    "correctAnswer": "To detect light and color"
+  },
+  {
+    "id": 13,
+    "questionText": "Which planet is known as the 'Red Planet'?",
+    "standard": "10",
+    "relatedStreams": ["Science"],
+    "options": ["Mars", "Jupiter", "Venus", "Saturn"],
+    "correctAnswer": "Mars"
+  },
+  {
+    "id": 14,
+    "questionText": "What is the law that states energy cannot be created or destroyed?",
+    "standard": "10",
+    "relatedStreams": ["Science"],
+    "options": ["Newton's Law", "Law of Conservation of Momentum", "Law of Conservation of Mass", "Law of Conservation of Energy"],
+    "correctAnswer": "Law of Conservation of Energy"
+  },
+  {
+    "id": 15,
+    "questionText": "What is the main component of natural gas?",
+    "standard": "10",
+    "relatedStreams": ["Science"],
+    "options": ["Ethane", "Methane", "Propane", "Butane"],
+    "correctAnswer": "Methane"
+  },
+  {
+    "id": 16,
+    "questionText": "Which part of the brain is responsible for controlling balance and posture?",
+    "standard": "10",
+    "relatedStreams": ["Science"],
+    "options": ["Cerebrum", "Cerebellum", "Medulla oblongata", "Hypothalamus"],
+    "correctAnswer": "Cerebellum"
+  },
+  {
+    "id": 17,
+    "questionText": "What is the formula of water?",
+    "standard": "10",
+    "relatedStreams": ["Science"],
+    "options": ["CO2", "H2O2", "H2O", "CH4"],
+    "correctAnswer": "H2O"
+  },
+  {
+    "id": 18,
+    "questionText": "The splitting of an atom's nucleus is called what?",
+    "standard": "10",
+    "relatedStreams": ["Science"],
+    "options": ["Nuclear fusion", "Nuclear fission", "Combustion", "Photosynthesis"],
+    "correctAnswer": "Nuclear fission"
+  },
+  {
+    "id": 19,
+    "questionText": "What is the process of making food by plants?",
+    "standard": "10",
+    "relatedStreams": ["Science"],
+    "options": ["Respiration", "Digestion", "Transpiration", "Photosynthesis"],
+    "correctAnswer": "Photosynthesis"
+  },
+  {
+    "id": 20,
+    "questionText": "What type of lens is used to correct hypermetropia (farsightedness)?",
+    "standard": "10",
+    "relatedStreams": ["Science"],
+    "options": ["Concave lens", "Convex lens", "Cylindrical lens", "Toric lens"],
+    "correctAnswer": "Convex lens"
+  },
+  {
+    "id": 21,
+    "questionText": "Which gas is a major component of the air we breathe?",
+    "standard": "10",
+    "relatedStreams": ["Science"],
+    "options": ["Oxygen", "Carbon Dioxide", "Nitrogen", "Argon"],
+    "correctAnswer": "Nitrogen"
+  },
+  {
+    "id": 22,
+    "questionText": "What is the main function of red blood cells?",
+    "standard": "10",
+    "relatedStreams": ["Science"],
+    "options": ["Fighting infections", "Clotting blood", "Carrying oxygen", "Producing hormones"],
+    "correctAnswer": "Carrying oxygen"
+  },
+  {
+    "id": 23,
+    "questionText": "Which law describes the relationship between voltage, current, and resistance?",
+    "standard": "10",
+    "relatedStreams": ["Science"],
+    "options": ["Newton's Law", "Ohm's Law", "Faraday's Law", "Joule's Law"],
+    "correctAnswer": "Ohm's Law"
+  },
+  {
+    "id": 24,
+    "questionText": "What is the chemical formula for salt?",
+    "standard": "10",
+    "relatedStreams": ["Science"],
+    "options": ["HCl", "H2SO4", "NaCl", "NaOH"],
+    "correctAnswer": "NaCl"
+  },
+  {
+    "id": 25,
+    "questionText": "What is the process of converting glucose into energy in the absence of oxygen?",
+    "standard": "10",
+    "relatedStreams": ["Science"],
+    "options": ["Aerobic respiration", "Anaerobic respiration", "Fermentation", "Photosynthesis"],
+    "correctAnswer": "Anaerobic respiration"
+  },
+  {
+    "id": 26,
+    "questionText": "Which type of wave is used in a microwave oven?",
+    "standard": "10",
+    "relatedStreams": ["Science"],
+    "options": ["Radio waves", "Infrared waves", "Microwaves", "Ultraviolet waves"],
+    "correctAnswer": "Microwaves"
+  },
+  {
+    "id": 27,
+    "questionText": "What is the boiling point of water in Celsius?",
+    "standard": "10",
+    "relatedStreams": ["Science"],
+    "options": ["0°C", "50°C", "100°C", "212°C"],
+    "correctAnswer": "100°C"
+  },
+  {
+    "id": 28,
+    "questionText": "Which instrument is used to measure atmospheric pressure?",
+    "standard": "10",
+    "relatedStreams": ["Science"],
+    "options": ["Thermometer", "Ammeter", "Barometer", "Voltmeter"],
+    "correctAnswer": "Barometer"
+  },
+  {
+    "id": 29,
+    "questionText": "What is the basic unit of life?",
+    "standard": "10",
+    "relatedStreams": ["Science"],
+    "options": ["Molecule", "Organ", "Cell", "Tissue"],
+    "correctAnswer": "Cell"
+  },
+  {
+    "id": 30,
+    "questionText": "What is the formula for calculating work done?",
+    "standard": "10",
+    "relatedStreams": ["Science"],
+    "options": ["W = F/d", "W = F*d", "W = d/F", "W = F+d"],
+    "correctAnswer": "W = F*d"
+  },
+
+ 
+  {
+    "id": 31,
+    "questionText": "What is the purpose of a Balance Sheet?",
+    "standard": "10",
+    "relatedStreams": ["Commerce"],
+    "options": ["To show a company's revenue", "To show a company's financial position", "To show a company's cash flow", "To show a company's profit"],
+    "correctAnswer": "To show a company's financial position"
+  },
+  {
+    "id": 32,
+    "questionText": "The price at which a good is sold is called what?",
+    "standard": "10",
+    "relatedStreams": ["Commerce"],
+    "options": ["Cost price", "Selling price", "Market price", "Retail price"],
+    "correctAnswer": "Selling price"
+  },
+  {
+    "id": 33,
+    "questionText": "What is the full form of GDP?",
+    "standard": "10",
+    "relatedStreams": ["Commerce"],
+    "options": ["Gross Domestic Product", "Gross Development Plan", "General Domestic Policy", "Global Domestic Production"],
+    "correctAnswer": "Gross Domestic Product"
+  },
+  {
+    "id": 34,
+    "questionText": "What is a 'liability' in accounting?",
+    "standard": "10",
+    "relatedStreams": ["Commerce"],
+    "options": ["Something a company owns", "Money a company owes to others", "Profit of a company", "A company's revenue"],
+    "correctAnswer": "Money a company owes to others"
+  },
+  {
+    "id": 35,
+    "questionText": "Which economic term refers to the total amount of money in circulation?",
+    "standard": "10",
+    "relatedStreams": ["Commerce"],
+    "options": ["Inflation", "Deflation", "Money supply", "Interest rate"],
+    "correctAnswer": "Money supply"
+  },
+  {
+    "id": 36,
+    "questionText": "What is a 'sole proprietorship'?",
+    "standard": "10",
+    "relatedStreams": ["Commerce"],
+    "options": ["A business owned by a group", "A business owned and run by one person", "A government-owned business", "A non-profit organization"],
+    "correctAnswer": "A business owned and run by one person"
+  },
+  {
+    "id": 37,
+    "questionText": "What does 'demand' mean in economics?",
+    "standard": "10",
+    "relatedStreams": ["Commerce"],
+    "options": ["The price of a product", "The quantity of a product people are willing to buy", "The supply of a product", "The cost of production"],
+    "correctAnswer": "The quantity of a product people are willing to buy"
+  },
+  {
+    "id": 38,
+    "questionText": "What is the primary function of a bank?",
+    "standard": "10",
+    "relatedStreams": ["Commerce"],
+    "options": ["Producing goods", "Lending money and accepting deposits", "Providing transportation", "Farming"],
+    "correctAnswer": "Lending money and accepting deposits"
+  },
+  {
+    "id": 39,
+    "questionText": "Which document shows the revenue and expenses of a company?",
+    "standard": "10",
+    "relatedStreams": ["Commerce"],
+    "options": ["Balance Sheet", "Income Statement", "Cash Flow Statement", "Trial Balance"],
+    "correctAnswer": "Income Statement"
+  },
+  {
+    "id": 40,
+    "questionText": "What is the goal of marketing?",
+    "standard": "10",
+    "relatedStreams": ["Commerce"],
+    "options": ["To produce goods", "To sell products and build brand loyalty", "To manage employees", "To file taxes"],
+    "correctAnswer": "To sell products and build brand loyalty"
+  },
+  {
+    "id": 41,
+    "questionText": "What is the primary role of a 'manager'?",
+    "standard": "10",
+    "relatedStreams": ["Commerce"],
+    "options": ["To own a company", "To operate machinery", "To plan, organize, and lead an organization", "To handle customer complaints"],
+    "correctAnswer": "To plan, organize, and lead an organization"
+  },
+  {
+    "id": 42,
+    "questionText": "In accounting, what does 'debit' represent?",
+    "standard": "10",
+    "relatedStreams": ["Commerce"],
+    "options": ["An increase in assets or expenses", "A decrease in assets or expenses", "A type of profit", "A type of loan"],
+    "correctAnswer": "An increase in assets or expenses"
+  },
+  {
+    "id": 43,
+    "questionText": "What is a market where goods are bought and sold?",
+    "standard": "10",
+    "relatedStreams": ["Commerce"],
+    "options": ["Stock market", "Labor market", "Product market", "Capital market"],
+    "correctAnswer": "Product market"
+  },
+  {
+    "id": 44,
+    "questionText": "What is the term for the excess of revenue over expenses?",
+    "standard": "10",
+    "relatedStreams": ["Commerce"],
+    "options": ["Loss", "Profit", "Liability", "Asset"],
+    "correctAnswer": "Profit"
+  },
+  {
+    "id": 45,
+    "questionText": "Which economic system is based on private ownership of resources?",
+    "standard": "10",
+    "relatedStreams": ["Commerce"],
+    "options": ["Socialism", "Communism", "Capitalism", "Mixed economy"],
+    "correctAnswer": "Capitalism"
+  },
+  {
+    "id": 46,
+    "questionText": "What is a 'creditor'?",
+    "standard": "10",
+    "relatedStreams": ["Commerce"],
+    "options": ["A person who owes money", "A person to whom money is owed", "A business owner", "A customer"],
+    "correctAnswer": "A person to whom money is owed"
+  },
+  {
+    "id": 47,
+    "questionText": "What does a 'budget' help you do?",
+    "standard": "10",
+    "relatedStreams": ["Commerce"],
+    "options": ["Earn more money", "Save money and track spending", "Buy new products", "Invest in stocks"],
+    "correctAnswer": "Save money and track spending"
+  },
+  {
+    "id": 48,
+    "questionText": "What is 'inflation'?",
+    "standard": "10",
+    "relatedStreams": ["Commerce"],
+    "options": ["A decrease in prices", "A general increase in prices over time", "A sudden economic boom", "A decrease in unemployment"],
+    "correctAnswer": "A general increase in prices over time"
+  },
+  {
+    "id": 49,
+    "questionText": "What is the primary function of a stock exchange?",
+    "standard": "10",
+    "relatedStreams": ["Commerce"],
+    "options": ["To sell vegetables", "To buy and sell shares of companies", "To store money", "To lend money"],
+    "correctAnswer": "To buy and sell shares of companies"
+  },
+  {
+    "id": 50,
+    "questionText": "The study of how people make choices in a world of limited resources is called what?",
+    "standard": "10",
+    "relatedStreams": ["Commerce"],
+    "options": ["Sociology", "Psychology", "Economics", "History"],
+    "correctAnswer": "Economics"
+  },
+  {
+    "id": 51,
+    "questionText": "What is 'human capital'?",
+    "standard": "10",
+    "relatedStreams": ["Commerce"],
+    "options": ["Physical tools and machinery", "The skills, knowledge, and experience of a person", "Money used for investment", "Natural resources"],
+    "correctAnswer": "The skills, knowledge, and experience of a person"
+  },
+  {
+    "id": 52,
+    "questionText": "What is a 'revenue'?",
+    "standard": "10",
+    "relatedStreams": ["Commerce"],
+    "options": ["Money spent by a business", "The total income from sales or services", "The profit after expenses", "Money borrowed from a bank"],
+    "correctAnswer": "The total income from sales or services"
+  },
+  {
+    "id": 53,
+    "questionText": "What is the purpose of a 'trial balance'?",
+    "standard": "10",
+    "relatedStreams": ["Commerce"],
+    "options": ["To show a company's financial position", "To check the arithmetical accuracy of ledger accounts", "To calculate profit", "To list all assets"],
+    "correctAnswer": "To check the arithmetical accuracy of ledger accounts"
+  },
+  {
+    "id": 54,
+    "questionText": "Which type of economy combines elements of both capitalism and socialism?",
+    "standard": "10",
+    "relatedStreams": ["Commerce"],
+    "options": ["Command economy", "Mixed economy", "Traditional economy", "Market economy"],
+    "correctAnswer": "Mixed economy"
+  },
+  {
+    "id": 55,
+    "questionText": "What is an 'asset' in business?",
+    "standard": "10",
+    "relatedStreams": ["Commerce"],
+    "options": ["A business's debt", "Something a business owns that has value", "Money owed to a business", "A business's expenses"],
+    "correctAnswer": "Something a business owns that has value"
+  },
+  {
+    "id": 56,
+    "questionText": "What is 'supply' in economics?",
+    "standard": "10",
+    "relatedStreams": ["Commerce"],
+    "options": ["The price of a product", "The quantity of a product available for sale", "The demand for a product", "The cost of advertising"],
+    "correctAnswer": "The quantity of a product available for sale"
+  },
+  {
+    "id": 57,
+    "questionText": "What is the full form of 'BSE'?",
+    "standard": "10",
+    "relatedStreams": ["Commerce"],
+    "options": ["Business Exchange System", "Bombay Stock Exchange", "Bank Services Executive", "British Stock Exchange"],
+    "correctAnswer": "Bombay Stock Exchange"
+  },
+  {
+    "id": 58,
+    "questionText": "What is the goal of 'cost accounting'?",
+    "standard": "10",
+    "relatedStreams": ["Commerce"],
+    "options": ["To prepare financial statements", "To calculate the cost of production", "To handle taxes", "To manage employees"],
+    "correctAnswer": "To calculate the cost of production"
+  },
+  {
+    "id": 59,
+    "questionText": "What is a 'dividend'?",
+    "standard": "10",
+    "relatedStreams": ["Commerce"],
+    "options": ["A type of loan", "A part of a company's profit paid to its shareholders", "The total sales of a company", "An asset of a company"],
+    "correctAnswer": "A part of a company's profit paid to its shareholders"
+  },
+  {
+    "id": 60,
+    "questionText": "The study of the economy as a whole, including inflation and unemployment, is called what?",
+    "standard": "10",
+    "relatedStreams": ["Commerce"],
+    "options": ["Microeconomics", "Macroeconomics", "Financial accounting", "Business studies"],
+    "correctAnswer": "Macroeconomics"
+  },
+
+  {
+    "id": 61,
+    "questionText": "Which Mughal Emperor built the Taj Mahal?",
+    "standard": "10",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["Akbar", "Jahangir", "Shah Jahan", "Aurangzeb"],
+    "correctAnswer": "Shah Jahan"
+  },
+  {
+    "id": 62,
+    "questionText": "What is the study of human societies and their development called?",
+    "standard": "10",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["Biology", "Physics", "Sociology", "Mathematics"],
+    "correctAnswer": "Sociology"
+  },
+  {
+    "id": 63,
+    "questionText": "Who was the first woman to be the Prime Minister of India?",
+    "standard": "10",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["Sonia Gandhi", "Indira Gandhi", "Pratibha Patil", "Sushma Swaraj"],
+    "correctAnswer": "Indira Gandhi"
+  },
+  {
+    "id": 64,
+    "questionText": "What is a 'democracy'?",
+    "standard": "10",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["Rule by a king", "Rule by a dictator", "Rule by a few people", "Rule by the people"],
+    "correctAnswer": "Rule by the people"
+  },
+  {
+    "id": 65,
+    "questionText": "Which of the following is an example of a renewable resource?",
+    "standard": "10",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["Coal", "Petroleum", "Solar energy", "Natural gas"],
+    "correctAnswer": "Solar energy"
+  },
+  {
+    "id": 66,
+    "questionText": "What is the capital of France?",
+    "standard": "10",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["Rome", "Berlin", "Paris", "Madrid"],
+    "correctAnswer": "Paris"
+  },
+  {
+    "id": 67,
+    "questionText": "What does a 'monarchy' mean?",
+    "standard": "10",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["Rule by a king or queen", "Rule by the military", "Rule by religious leaders", "Rule by a president"],
+    "correctAnswer": "Rule by a king or queen"
+  },
+  {
+    "id": 68,
+    "questionText": "What is the study of the Earth and its features?",
+    "standard": "10",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["Biology", "Physics", "Geography", "History"],
+    "correctAnswer": "Geography"
+  },
+  {
+    "id": 69,
+    "questionText": "Who wrote 'The Diary of a Young Girl'?",
+    "standard": "10",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["Helen Keller", "Anne Frank", "Malala Yousafzai", "Marie Curie"],
+    "correctAnswer": "Anne Frank"
+  },
+  {
+    "id": 70,
+    "questionText": "What is the purpose of a Constitution?",
+    "standard": "10",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["To list laws for a nation", "To manage a business", "To outline the structure of a government", "To write a story"],
+    "correctAnswer": "To outline the structure of a government"
+  },
+  {
+    "id": 71,
+    "questionText": "Which ancient civilization developed the concept of zero?",
+    "standard": "10",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["Roman", "Greek", "Egyptian", "Indian"],
+    "correctAnswer": "Indian"
+  },
+  {
+    "id": 72,
+    "questionText": "What is 'literacy rate'?",
+    "standard": "10",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["The number of books sold", "The percentage of people who can read and write", "The number of schools in a country", "The number of newspapers printed"],
+    "correctAnswer": "The percentage of people who can read and write"
+  },
+  {
+    "id": 73,
+    "questionText": "What is the highest peak in the world?",
+    "standard": "10",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["K2", "Mount Everest", "Mount Kilimanjaro", "Mount Fuji"],
+    "correctAnswer": "Mount Everest"
+  },
+  {
+    "id": 74,
+    "questionText": "Who is considered the 'Father of the Indian Constitution'?",
+    "standard": "10",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["Mahatma Gandhi", "Jawaharlal Nehru", "B.R. Ambedkar", "Sardar Patel"],
+    "correctAnswer": "B.R. Ambedkar"
+  },
+  {
+    "id": 75,
+    "questionText": "What is the term for a large, continuous mass of land?",
+    "standard": "10",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["Island", "Continent", "Country", "Peninsula"],
+    "correctAnswer": "Continent"
+  },
+  {
+    "id": 76,
+    "questionText": "What is 'journalism'?",
+    "standard": "10",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["The study of stars", "The practice of gathering and reporting news", "The art of painting", "The study of ancient languages"],
+    "correctAnswer": "The practice of gathering and reporting news"
+  },
+  {
+    "id": 77,
+    "questionText": "Which ancient river valley civilization is known for its pyramids?",
+    "standard": "10",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["Indus Valley", "Mesopotamian", "Chinese", "Egyptian"],
+    "correctAnswer": "Egyptian"
+  },
+  {
+    "id": 78,
+    "questionText": "What does a 'civil servant' do?",
+    "standard": "10",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["Works in a private company", "Works in a factory", "Works for the government", "Works on a farm"],
+    "correctAnswer": "Works for the government"
+  },
+  {
+    "id": 79,
+    "questionText": "What is the term for the art of effective or persuasive speaking or writing?",
+    "standard": "10",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["Rhetoric", "Grammar", "Syntax", "Vocabulary"],
+    "correctAnswer": "Rhetoric"
+  },
+  {
+    "id": 80,
+    "questionText": "What is 'psychology'?",
+    "standard": "10",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["The study of animals", "The study of plants", "The study of the human mind and behavior", "The study of rocks"],
+    "correctAnswer": "The study of the human mind and behavior"
+  },
+  {
+    "id": 81,
+    "questionText": "What is the capital of Japan?",
+    "standard": "10",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["Kyoto", "Osaka", "Tokyo", "Hiroshima"],
+    "correctAnswer": "Tokyo"
+  },
+  {
+    "id": 82,
+    "questionText": "What is the purpose of 'human rights'?",
+    "standard": "10",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["To protect animals", "To ensure every person is treated equally and with dignity", "To manage business operations", "To protect the environment"],
+    "correctAnswer": "To ensure every person is treated equally and with dignity"
+  },
+  {
+    "id": 83,
+    "questionText": "What is the world's largest ocean?",
+    "standard": "10",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["Atlantic", "Indian", "Arctic", "Pacific"],
+    "correctAnswer": "Pacific"
+  },
+  {
+    "id": 84,
+    "questionText": "What does 'feudalism' mean in history?",
+    "standard": "10",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["A system of government with a president", "A system based on military rule", "A social system based on land ownership", "A system of trade"],
+    "correctAnswer": "A social system based on land ownership"
+  },
+  {
+    "id": 85,
+    "questionText": "What is a 'cartographer'?",
+    "standard": "10",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["Someone who studies stars", "Someone who creates maps", "Someone who studies ancient artifacts", "Someone who writes books"],
+    "correctAnswer": "Someone who creates maps"
+  },
+  {
+    "id": 86,
+    "questionText": "What is the term for a person's individual rights and freedoms?",
+    "standard": "10",
+    "options": ["Legal obligations", "Civil liberties", "Economic policies", "Social norms"],
+    "correctAnswer": "Civil liberties"
+  },
+  {
+    "id": 87,
+    "questionText": "What is the term for a drawing or painting that depicts a scene of natural beauty?",
+    "standard": "10",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["Still life", "Portrait", "Landscape", "Abstract"],
+    "correctAnswer": "Landscape"
+  },
+  {
+    "id": 88,
+    "questionText": "Who was the first woman to win a Nobel Prize?",
+    "standard": "10",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["Marie Curie", "Mother Teresa", "Rosa Parks", "Jane Austen"],
+    "correctAnswer": "Marie Curie"
+  },
+  {
+    "id": 89,
+    "questionText": "What does the term 'social' refer to in social sciences?",
+    "standard": "10",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["The study of individual thoughts", "The study of human behavior and relationships", "The study of numbers", "The study of planets"],
+    "correctAnswer": "The study of human behavior and relationships"
+  },
+  {
+    "id": 90,
+    "questionText": "What is the highest court in India?",
+    "standard": "10",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["High Court", "District Court", "Supreme Court", "Civil Court"],
+    "correctAnswer": "Supreme Court"
+  },
+
+ 
+  {
+    "id": 91,
+    "questionText": "What is 'thermodynamics'?",
+    "standard": "12",
+    "relatedStreams": ["Science"],
+    "options": ["Study of chemical reactions", "Study of heat and its relation to other forms of energy", "Study of light", "Study of sound"],
+    "correctAnswer": "Study of heat and its relation to other forms of energy"
+  },
+  {
+    "id": 92,
+    "questionText": "In organic chemistry, what is an 'isomer'?",
+    "standard": "12",
+    "relatedStreams": ["Science"],
+    "options": ["Compounds with the same chemical formula but different structures", "Compounds with different chemical formulas", "Compounds with a ring structure", "Compounds with a double bond"],
+    "correctAnswer": "Compounds with the same chemical formula but different structures"
+  },
+  {
+    "id": 93,
+    "questionText": "What is 'genetics'?",
+    "standard": "12",
+    "relatedStreams": ["Science"],
+    "options": ["The study of the human body", "The study of heredity and the variation of inherited characteristics", "The study of plants", "The study of human behavior"],
+    "correctAnswer": "The study of heredity and the variation of inherited characteristics"
+  },
+  {
+    "id": 94,
+    "questionText": "What is the function of 'antibodies'?",
+    "standard": "12",
+    "relatedStreams": ["Science"],
+    "options": ["To transport oxygen", "To fight foreign substances in the body", "To clot blood", "To digest food"],
+    "correctAnswer": "To fight foreign substances in the body"
+  },
+  {
+    "id": 95,
+    "questionText": "What is 'electromagnetic induction'?",
+    "standard": "12",
+    "relatedStreams": ["Science"],
+    "options": ["The production of a magnetic field by electric current", "The production of an electric current by a changing magnetic field", "The production of light", "The production of heat"],
+    "correctAnswer": "The production of an electric current by a changing magnetic field"
+  },
+  {
+    "id": 96,
+    "questionText": "What is 'calculus'?",
+    "standard": "12",
+    "relatedStreams": ["Science"],
+    "options": ["The study of numbers", "The study of shapes", "The study of rates of change and accumulation", "The study of equations"],
+    "correctAnswer": "The study of rates of change and accumulation"
+  },
+  {
+    "id": 97,
+    "questionText": "What is the difference between 'mitosis' and 'meiosis'?",
+    "standard": "12",
+    "relatedStreams": ["Science"],
+    "options": ["Mitosis produces body cells, meiosis produces sex cells", "Mitosis produces sex cells, meiosis produces body cells", "Mitosis is for plants, meiosis is for animals", "They are the same"],
+    "correctAnswer": "Mitosis produces body cells, meiosis produces sex cells"
+  },
+  {
+    "id": 98,
+    "questionText": "What is a 'semiconductor'?",
+    "standard": "12",
+    "relatedStreams": ["Science"],
+    "options": ["A material that cannot conduct electricity", "A material with conductivity between a conductor and an insulator", "A material that conducts electricity very well", "A type of plastic"],
+    "correctAnswer": "A material with conductivity between a conductor and an insulator"
+  },
+  {
+    "id": 99,
+    "questionText": "What is the 'Law of Conservation of Momentum'?",
+    "standard": "12",
+    "relatedStreams": ["Science"],
+    "options": ["Momentum is always increasing", "Momentum is always decreasing", "The total momentum of a system remains constant if no external forces act on it", "The total momentum is always zero"],
+    "correctAnswer": "The total momentum of a system remains constant if no external forces act on it"
+  },
+  {
+    "id": 100,
+    "questionText": "What is 'entropy' in chemistry?",
+    "standard": "12",
+    "relatedStreams": ["Science"],
+    "options": ["The measure of order in a system", "The measure of disorder or randomness in a system", "The amount of heat in a system", "The amount of work done by a system"],
+    "correctAnswer": "The measure of disorder or randomness in a system"
+  },
+  {
+    "id": 101,
+    "questionText": "What is the main function of the 'pituitary gland'?",
+    "standard": "12",
+    "relatedStreams": ["Science"],
+    "options": ["To regulate blood pressure", "To produce digestive enzymes", "To control other endocrine glands", "To regulate sleep"],
+    "correctAnswer": "To control other endocrine glands"
+  },
+  {
+    "id": 102,
+    "questionText": "What is 'refraction'?",
+    "standard": "12",
+    "relatedStreams": ["Science"],
+    "options": ["Bending of light as it passes from one medium to another", "Bouncing of light off a surface", "Spreading of light into its component colors", "Absorption of light"],
+    "correctAnswer": "Bending of light as it passes from one medium to another"
+  },
+  {
+    "id": 103,
+    "questionText": "What is the formula for 'mole' in chemistry?",
+    "standard": "12",
+    "relatedStreams": ["Science"],
+    "options": ["Mass / Molar mass", "Mass * Molar mass", "Mass + Molar mass", "Mass - Molar mass"],
+    "correctAnswer": "Mass / Molar mass"
+  },
+  {
+    "id": 104,
+    "questionText": "What is 'biotechnology'?",
+    "standard": "12",
+    "relatedStreams": ["Science"],
+    "options": ["The study of large machines", "The use of living systems to develop or make products", "The study of space", "The study of Earth's climate"],
+    "correctAnswer": "The use of living systems to develop or make products"
+  },
+  {
+    "id": 105,
+    "questionText": "What is a 'vector quantity'?",
+    "standard": "12",
+    "relatedStreams": ["Science"],
+    "options": ["A quantity with only magnitude", "A quantity with both magnitude and direction", "A quantity that is always constant", "A quantity that has no unit"],
+    "correctAnswer": "A quantity with both magnitude and direction"
+  },
+  {
+    "id": 106,
+    "questionText": "What is a 'catalyst'?",
+    "standard": "12",
+    "relatedStreams": ["Science"],
+    "options": ["A substance that slows down a chemical reaction", "A substance that changes the rate of a chemical reaction without being consumed", "A product of a chemical reaction", "A type of solvent"],
+    "correctAnswer": "A substance that changes the rate of a chemical reaction without being consumed"
+  },
+  {
+    "id": 107,
+    "questionText": "What is the function of the 'nephrons' in the kidneys?",
+    "standard": "12",
+    "relatedStreams": ["Science"],
+    "options": ["To produce insulin", "To filter blood and produce urine", "To produce hormones", "To regulate body temperature"],
+    "correctAnswer": "To filter blood and produce urine"
+  },
+  {
+    "id": 108,
+    "questionText": "What is the 'Doppler effect'?",
+    "standard": "12",
+    "relatedStreams": ["Science"],
+    "options": ["Change in frequency of a wave in relation to an observer", "Change in color of light", "Change in volume of sound", "Change in temperature"],
+    "correctAnswer": "Change in frequency of a wave in relation to an observer"
+  },
+  {
+    "id": 109,
+    "questionText": "What is 'organic chemistry'?",
+    "standard": "12",
+    "relatedStreams": ["Science"],
+    "options": ["The study of non-living things", "The study of carbon-containing compounds", "The study of minerals", "The study of a specific type of rock"],
+    "correctAnswer": "The study of carbon-containing compounds"
+  },
+  {
+    "id": 110,
+    "questionText": "What is the main function of 'DNA'?",
+    "standard": "12",
+    "relatedStreams": ["Science"],
+    "options": ["To provide energy to the cell", "To carry genetic instructions for the development and functioning of living organisms", "To build proteins", "To transport nutrients"],
+    "correctAnswer": "To carry genetic instructions for the development and functioning of living organisms"
+  },
+  {
+    "id": 111,
+    "questionText": "What is 'quantum mechanics'?",
+    "standard": "12",
+    "relatedStreams": ["Science"],
+    "options": ["The study of large objects", "The study of motion and forces", "The study of the physical world at the level of atoms and subatomic particles", "The study of heat"],
+    "correctAnswer": "The study of the physical world at the level of atoms and subatomic particles"
+  },
+  {
+    "id": 112,
+    "questionText": "What is an 'enthalpy change'?",
+    "standard": "12",
+    "relatedStreams": ["Science"],
+    "options": ["The total energy of a system", "The change in heat content of a system", "The change in volume of a system", "The change in pressure of a system"],
+    "correctAnswer": "The change in heat content of a system"
+  },
+  {
+    "id": 113,
+    "questionText": "What is the function of 'enzymes'?",
+    "standard": "12",
+    "relatedStreams": ["Science"],
+    "options": ["To transport oxygen", "To speed up chemical reactions in the body", "To provide energy", "To store genetic information"],
+    "correctAnswer": "To speed up chemical reactions in the body"
+  },
+  {
+    "id": 114,
+    "questionText": "What is the 'photoelectric effect'?",
+    "standard": "12",
+    "relatedStreams": ["Science"],
+    "options": ["The emission of light from a substance", "The emission of electrons from a substance when light is shined on it", "The absorption of heat", "The change of state of a substance"],
+    "correctAnswer": "The emission of electrons from a substance when light is shined on it"
+  },
+  {
+    "id": 115,
+    "questionText": "What is 'polymorphism' in biology?",
+    "standard": "12",
+    "relatedStreams": ["Science"],
+    "options": ["The ability of an organism to change color", "The occurrence of multiple forms or types within a species", "The process of a cell dividing", "The process of a plant growing"],
+    "correctAnswer": "The occurrence of multiple forms or types within a species"
+  },
+  {
+    "id": 116,
+    "questionText": "What is the 'Principle of Superposition' in waves?",
+    "standard": "12",
+    "relatedStreams": ["Science"],
+    "options": ["When two waves meet, their amplitudes add up", "When two waves meet, their amplitudes cancel out", "Waves always travel in a straight line", "Waves can only exist in one medium"],
+    "correctAnswer": "When two waves meet, their amplitudes add up"
+  },
+  {
+    "id": 117,
+    "questionText": "What is 'electrochemistry'?",
+    "standard": "12",
+    "relatedStreams": ["Science"],
+    "options": ["The study of light and its effects", "The study of the relationship between electricity and chemical reactions", "The study of heat transfer", "The study of nuclear fission"],
+    "correctAnswer": "The study of the relationship between electricity and chemical reactions"
+  },
+  {
+    "id": 118,
+    "questionText": "What is 'immunology'?",
+    "standard": "12",
+    "relatedStreams": ["Science"],
+    "options": ["The study of the digestive system", "The study of the human immune system", "The study of the brain", "The study of bones"],
+    "correctAnswer": "The study of the human immune system"
+  },
+  {
+    "id": 119,
+    "questionText": "What is 'biophysics'?",
+    "standard": "12",
+    "relatedStreams": ["Science"],
+    "options": ["The study of plants", "The application of physics to biological systems", "The study of the human body", "The study of chemical reactions"],
+    "correctAnswer": "The application of physics to biological systems"
+  },
+  {
+    "id": 120,
+    "questionText": "What is the 'Law of Universal Gravitation'?",
+    "standard": "12",
+    "relatedStreams": ["Science"],
+    "options": ["All objects attract each other with a force proportional to their masses and inversely proportional to the square of the distance between them", "Gravity is only present on Earth", "Objects in motion stay in motion", "Energy cannot be created or destroyed"],
+    "correctAnswer": "All objects attract each other with a force proportional to their masses and inversely proportional to the square of the distance between them"
+  },
+
+ 
+  {
+    "id": 121,
+    "questionText": "What is 'financial management'?",
+    "standard": "12",
+    "relatedStreams": ["Commerce"],
+    "options": ["The process of managing a company's finances to achieve its goals", "The process of managing employees", "The process of producing goods", "The process of selling products"],
+    "correctAnswer": "The process of managing a company's finances to achieve its goals"
+  },
+  {
+    "id": 122,
+    "questionText": "What is a 'non-profit organization'?",
+    "standard": "12",
+    "relatedStreams": ["Commerce"],
+    "options": ["An organization that makes a lot of profit", "An organization that does not aim to make a profit", "An organization that is owned by the government", "An organization that is owned by a single person"],
+    "correctAnswer": "An organization that does not aim to make a profit"
+  },
+  {
+    "id": 123,
+    "questionText": "What is 'capital budgeting'?",
+    "standard": "12",
+    "relatedStreams": ["Commerce"],
+    "options": ["The process of managing daily expenses", "The process of planning and managing long-term investments", "The process of hiring new employees", "The process of creating a marketing plan"],
+    "correctAnswer": "The process of planning and managing long-term investments"
+  },
+  {
+    "id": 124,
+    "questionText": "What is the 'stock market'?",
+    "standard": "12",
+    "relatedStreams": ["Commerce"],
+    "options": ["A market for buying and selling vegetables", "A market for buying and selling shares of companies", "A market for buying and selling houses", "A market for buying and selling cars"],
+    "correctAnswer": "A market for buying and selling shares of companies"
+  },
+  {
+    "id": 125,
+    "questionText": "What is a 'partnership' in business?",
+    "standard": "12",
+    "relatedStreams": ["Commerce"],
+    "options": ["A business owned by one person", "A business owned by two or more people who share profits and losses", "A government-owned business", "A business that sells products to the government"],
+    "correctAnswer": "A business owned by two or more people who share profits and losses"
+  },
+  {
+    "id": 126,
+    "questionText": "What is 'monopoly'?",
+    "standard": "12",
+    "relatedStreams": ["Commerce"],
+    "options": ["A market with many buyers and sellers", "A market with one seller and many buyers", "A market with many sellers and one buyer", "A market with no sellers or buyers"],
+    "correctAnswer": "A market with one seller and many buyers"
+  },
+  {
+    "id": 127,
+    "questionText": "What is a 'tax'?",
+    "standard": "12",
+    "relatedStreams": ["Commerce"],
+    "options": ["Money given to a person", "Money paid to the government to fund public services", "Money paid to a business", "Money paid to a bank"],
+    "correctAnswer": "Money paid to the government to fund public services"
+  },
+  {
+    "id": 128,
+    "questionText": "What is 'globalization'?",
+    "standard": "12",
+    "relatedStreams": ["Commerce"],
+    "options": ["The process of local businesses becoming bigger", "The process of countries becoming more interconnected through trade and culture", "The process of a company going out of business", "The process of a business hiring new employees"],
+    "correctAnswer": "The process of countries becoming more interconnected through trade and culture"
+  },
+  {
+    "id": 129,
+    "questionText": "What is the 'supply chain'?",
+    "standard": "12",
+    "relatedStreams": ["Commerce"],
+    "options": ["The process of selling products to customers", "The system of organizations, people, activities, information, and resources involved in moving a product from supplier to customer", "The process of managing employees", "The process of creating a marketing plan"],
+    "correctAnswer": "The system of organizations, people, activities, information, and resources involved in moving a product from supplier to customer"
+  },
+  {
+    "id": 130,
+    "questionText": "What is 'corporate social responsibility'?",
+    "standard": "12",
+    "relatedStreams": ["Commerce"],
+    "options": ["A business's legal obligation to make a profit", "A business's responsibility to act in a way that benefits society and the environment", "A business's responsibility to its shareholders", "A business's responsibility to its employees"],
+    "correctAnswer": "A business's responsibility to act in a way that benefits society and the environment"
+  },
+  {
+    "id": 131,
+    "questionText": "What is 'business ethics'?",
+    "standard": "12",
+    "relatedStreams": ["Commerce"],
+    "options": ["The study of business law", "The study of moral principles and values in a business context", "The study of business history", "The study of business finances"],
+    "correctAnswer": "The study of moral principles and values in a business context"
+  },
+  {
+    "id": 132,
+    "questionText": "What is 'financial accounting'?",
+    "standard": "12",
+    "relatedStreams": ["Commerce"],
+    "options": ["The process of recording, summarizing, and reporting business transactions for external users", "The process of managing a company's daily expenses", "The process of calculating the cost of production", "The process of creating a marketing plan"],
+    "correctAnswer": "The process of recording, summarizing, and reporting business transactions for external users"
+  },
+  {
+    "id": 133,
+    "questionText": "What is 'demographics'?",
+    "standard": "12",
+    "relatedStreams": ["Commerce"],
+    "options": ["The study of Earth's climate", "The study of human populations, including size, growth, and distribution", "The study of business law", "The study of marketing"],
+    "correctAnswer": "The study of human populations, including size, growth, and distribution"
+  },
+  {
+    "id": 134,
+    "questionText": "What is 'trade'?",
+    "standard": "12",
+    "relatedStreams": ["Commerce"],
+    "options": ["The act of selling products", "The act of buying products", "The act of buying and selling goods and services", "The act of producing goods"],
+    "correctAnswer": "The act of buying and selling goods and services"
+  },
+  {
+    "id": 135,
+    "questionText": "What is the 'Gross National Product (GNP)'?",
+    "standard": "12",
+    "relatedStreams": ["Commerce"],
+    "options": ["The total value of goods and services produced by a country's citizens both domestically and abroad", "The total value of goods and services produced within a country", "The total amount of money in circulation", "The total profit of a country"],
+    "correctAnswer": "The total value of goods and services produced by a country's citizens both domestically and abroad"
+  },
+  {
+    "id": 136,
+    "questionText": "What is 'cost of goods sold'?",
+    "standard": "12",
+    "relatedStreams": ["Commerce"],
+    "options": ["The price at which a product is sold", "The cost of producing the goods that a company sells", "The profit a company makes", "The expenses of a company"],
+    "correctAnswer": "The cost of producing the goods that a company sells"
+  },
+  {
+    "id": 137,
+    "questionText": "What is 'liquidity' in finance?",
+    "standard": "12",
+    "relatedStreams": ["Commerce"],
+    "options": ["The ease with which an asset can be converted into cash without losing its value", "The amount of profit a company makes", "The amount of debt a company has", "The amount of assets a company has"],
+    "correctAnswer": "The ease with which an asset can be converted into cash without losing its value"
+  },
+  {
+    "id": 138,
+    "questionText": "What is 'market segmentation'?",
+    "standard": "12",
+    "relatedStreams": ["Commerce"],
+    "options": ["The process of selling products in a new market", "The process of dividing a broad consumer market into sub-groups based on certain criteria", "The process of creating a new product", "The process of advertising a product"],
+    "correctAnswer": "The process of dividing a broad consumer market into sub-groups based on certain criteria"
+  },
+  {
+    "id": 139,
+    "questionText": "What is 'public limited company'?",
+    "standard": "12",
+    "relatedStreams": ["Commerce"],
+    "options": ["A company with a few shareholders", "A company whose shares can be bought and sold by the public", "A company that is owned by the government", "A company that is owned by one person"],
+    "correctAnswer": "A company whose shares can be bought and sold by the public"
+  },
+  {
+    "id": 140,
+    "questionText": "What is a 'loan'?",
+    "standard": "12",
+    "relatedStreams": ["Commerce"],
+    "options": ["Money you give to someone", "Money you borrow from a bank or person with an agreement to pay it back", "Money you earn from a job", "Money you spend on products"],
+    "correctAnswer": "Money you borrow from a bank or person with an agreement to pay it back"
+  },
+  {
+    "id": 141,
+    "questionText": "What is 'e-commerce'?",
+    "standard": "12",
+    "relatedStreams": ["Commerce"],
+    "options": ["The sale of products in a store", "The sale of products online", "The sale of products to a government", "The sale of products to a foreign country"],
+    "correctAnswer": "The sale of products online"
+  },
+  {
+    "id": 142,
+    "questionText": "What is a 'business plan'?",
+    "standard": "12",
+    "relatedStreams": ["Commerce"],
+    "options": ["A document that outlines a company's goals and how it will achieve them", "A document that shows a company's financial position", "A document that shows a company's profit", "A document that shows a company's revenue"],
+    "correctAnswer": "A document that outlines a company's goals and how it will achieve them"
+  },
+  {
+    "id": 143,
+    "questionText": "What is 'working capital'?",
+    "standard": "12",
+    "relatedStreams": ["Commerce"],
+    "options": ["The money used for long-term investments", "The money used for a business's day-to-day operations", "The profit of a company", "The total revenue of a company"],
+    "correctAnswer": "The money used for a business's day-to-day operations"
+  },
+  {
+    "id": 144,
+    "questionText": "What is the 'P/E ratio'?",
+    "standard": "12",
+    "relatedStreams": ["Commerce"],
+    "options": ["Price-to-earnings ratio, used to value a company's stock", "Profit-to-expense ratio, used to calculate profit", "Price-to-equity ratio, used to calculate equity", "Profit-to-earnings ratio, used to calculate earnings"],
+    "correctAnswer": "Price-to-earnings ratio, used to value a company's stock"
+  },
+  {
+    "id": 145,
+    "questionText": "What is a 'debenture'?",
+    "standard": "12",
+    "relatedStreams": ["Commerce"],
+    "options": ["A type of share", "A type of loan, usually from a company", "A type of asset", "A type of profit"],
+    "correctAnswer": "A type of loan, usually from a company"
+  },
+  {
+    "id": 146,
+    "questionText": "What is a 'brand'?",
+    "standard": "12",
+    "relatedStreams": ["Commerce"],
+    "options": ["A type of product", "A name, term, design, or symbol that identifies a seller's products and differentiates them from competitors", "A type of business", "A type of marketing"],
+    "correctAnswer": "A name, term, design, or symbol that identifies a seller's products and differentiates them from competitors"
+  },
+  {
+    "id": 147,
+    "questionText": "What is 'inflation rate'?",
+    "standard": "12",
+    "relatedStreams": ["Commerce"],
+    "options": ["The rate at which prices are decreasing", "The rate at which prices are increasing", "The rate at which the economy is growing", "The rate at which unemployment is decreasing"],
+    "correctAnswer": "The rate at which prices are increasing"
+  },
+  {
+    "id": 148,
+    "questionText": "What is a 'portfolio' in finance?",
+    "standard": "12",
+    "relatedStreams": ["Commerce"],
+    "options": ["A collection of paintings", "A collection of financial investments, such as stocks and bonds", "A collection of business plans", "A collection of marketing materials"],
+    "correctAnswer": "A collection of financial investments, such as stocks and bonds"
+  },
+  {
+    "id": 149,
+    "questionText": "What is 'fiscal policy'?",
+    "standard": "12",
+    "relatedStreams": ["Commerce"],
+    "options": ["The way a government manages its finances through spending and taxation", "The way a government manages its currency", "The way a government manages its foreign policy", "The way a government manages its military"],
+    "correctAnswer": "The way a government manages its finances through spending and taxation"
+  },
+  {
+    "id": 150,
+    "questionText": "What is 'monetary policy'?",
+    "standard": "12",
+    "relatedStreams": ["Commerce"],
+    "options": ["The way a government manages its spending and taxation", "The way a central bank manages the money supply and interest rates", "The way a government manages its foreign policy", "The way a government manages its military"],
+    "correctAnswer": "The way a central bank manages the money supply and interest rates"
+  },
+
+ 
+  {
+    "id": 151,
+    "questionText": "What is the 'Renaissance'?",
+    "standard": "12",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["A period of economic decline", "A period of artistic, cultural, and political rebirth in Europe", "A period of war", "A period of scientific discovery"],
+    "correctAnswer": "A period of artistic, cultural, and political rebirth in Europe"
+  },
+  {
+    "id": 152,
+    "questionText": "What is 'political science'?",
+    "standard": "12",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["The study of the government and political systems", "The study of human behavior", "The study of ancient civilizations", "The study of the Earth's climate"],
+    "correctAnswer": "The study of the government and political systems"
+  },
+  {
+    "id": 153,
+    "questionText": "What is the 'Cold War'?",
+    "standard": "12",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["A military conflict between two countries", "A period of political tension and military rivalry between the US and the Soviet Union", "A period of peace", "A period of economic growth"],
+    "correctAnswer": "A period of political tension and military rivalry between the US and the Soviet Union"
+  },
+  {
+    "id": 154,
+    "questionText": "What is 'sociology'?",
+    "standard": "12",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["The study of individual behavior", "The study of human societies and their development", "The study of ancient artifacts", "The study of plants"],
+    "correctAnswer": "The study of human societies and their development"
+  },
+  {
+    "id": 155,
+    "questionText": "What is 'geopolitics'?",
+    "standard": "12",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["The study of Earth's climate", "The study of the effects of geography on international relations", "The study of political parties", "The study of business"],
+    "correctAnswer": "The study of the effects of geography on international relations"
+  },
+  {
+    "id": 156,
+    "questionText": "Who was 'Karl Marx'?",
+    "standard": "12",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["A famous artist", "A famous scientist", "A famous philosopher and economist who developed the theory of communism", "A famous writer"],
+    "correctAnswer": "A famous philosopher and economist who developed the theory of communism"
+  },
+  {
+    "id": 157,
+    "questionText": "What is the 'United Nations'?",
+    "standard": "12",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["A military organization", "An international organization formed to promote cooperation and peace", "A business organization", "A sports organization"],
+    "correctAnswer": "An international organization formed to promote cooperation and peace"
+  },
+  {
+    "id": 158,
+    "questionText": "What is 'journalism ethics'?",
+    "standard": "12",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["Rules for writing stories", "Principles and standards that guide the behavior of journalists", "Rules for selling newspapers", "Rules for taking photos"],
+    "correctAnswer": "Principles and standards that guide the behavior of journalists"
+  },
+  {
+    "id": 159,
+    "questionText": "What is a 'legal system'?",
+    "standard": "12",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["The system of courts and laws in a country", "The system of schools in a country", "The system of roads in a country", "The system of banks in a country"],
+    "correctAnswer": "The system of courts and laws in a country"
+  },
+  {
+    "id": 160,
+    "questionText": "What is 'cognitive psychology'?",
+    "standard": "12",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["The study of human emotions", "The study of mental processes such as attention, language use, and memory", "The study of human relationships", "The study of animal behavior"],
+    "correctAnswer": "The study of mental processes such as attention, language use, and memory"
+  },
+  {
+    "id": 161,
+    "questionText": "What is a 'social movement'?",
+    "standard": "12",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["A movement for political change", "A movement for economic change", "A collective effort by a group of people to bring about social change", "A movement for artistic change"],
+    "correctAnswer": "A collective effort by a group of people to bring about social change"
+  },
+  {
+    "id": 162,
+    "questionText": "What is 'international relations'?",
+    "standard": "12",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["The study of relationships between countries", "The study of relationships between people", "The study of relationships between businesses", "The study of relationships between animals"],
+    "correctAnswer": "The study of relationships between countries"
+  },
+  {
+    "id": 163,
+    "questionText": "What is 'archaeology'?",
+    "standard": "12",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["The study of ancient artifacts and civilizations", "The study of stars", "The study of the human body", "The study of languages"],
+    "correctAnswer": "The study of ancient artifacts and civilizations"
+  },
+  {
+    "id": 164,
+    "questionText": "What is the 'Enlightenment'?",
+    "standard": "12",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["A period of darkness", "A period of intellectual and philosophical development in Europe", "A period of war", "A period of economic decline"],
+    "correctAnswer": "A period of intellectual and philosophical development in Europe"
+  },
+  {
+    "id": 165,
+    "questionText": "What is a 'political party'?",
+    "standard": "12",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["A group of people who share the same political beliefs and work together to get elected to office", "A group of people who play sports", "A group of people who sing songs", "A group of people who sell products"],
+    "correctAnswer": "A group of people who share the same political beliefs and work together to get elected to office"
+  },
+  {
+    "id": 166,
+    "questionText": "What is the 'Bicameral Legislature'?",
+    "standard": "12",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["A legislature with one house", "A legislature with two houses or chambers", "A legislature with three houses", "A legislature with no houses"],
+    "correctAnswer": "A legislature with two houses or chambers"
+  },
+  {
+    "id": 167,
+    "questionText": "What is 'liberalism' in political theory?",
+    "standard": "12",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["A political philosophy that emphasizes individual freedom and equality", "A political philosophy that emphasizes government control", "A political philosophy that emphasizes military power", "A political philosophy that emphasizes tradition"],
+    "correctAnswer": "A political philosophy that emphasizes individual freedom and equality"
+  },
+  {
+    "id": 168,
+    "questionText": "What is 'anthropology'?",
+    "standard": "12",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["The study of human societies and their cultures", "The study of plants", "The study of animals", "The study of the Earth's climate"],
+    "correctAnswer": "The study of human societies and their cultures"
+  },
+  {
+    "id": 169,
+    "questionText": "What is a 'humanities degree'?",
+    "standard": "12",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["A degree in business", "A degree that focuses on the study of human culture and history", "A degree in science", "A degree in technology"],
+    "correctAnswer": "A degree that focuses on the study of human culture and history"
+  },
+  {
+    "id": 170,
+    "questionText": "What is 'jurisprudence'?",
+    "standard": "12",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["The study of laws and legal systems", "The study of business", "The study of psychology", "The study of history"],
+    "correctAnswer": "The study of laws and legal systems"
+  },
+  {
+    "id": 171,
+    "questionText": "What is the 'Separation of Powers'?",
+    "standard": "12",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["The division of government into different branches to prevent any one branch from having too much power", "The division of power between the government and the people", "The division of power between states", "The division of power between cities"],
+    "correctAnswer": "The division of government into different branches to prevent any one branch from having too much power"
+  },
+  {
+    "id": 172,
+    "questionText": "What is 'sociology of education'?",
+    "standard": "12",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["The study of how schools are managed", "The study of how social institutions and forces affect education", "The study of teaching methods", "The study of student behavior"],
+    "correctAnswer": "The study of how social institutions and forces affect education"
+  },
+  {
+    "id": 173,
+    "questionText": "What is 'demography'?",
+    "standard": "12",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["The study of trees", "The study of human populations", "The study of the economy", "The study of the weather"],
+    "correctAnswer": "The study of human populations"
+  },
+  {
+    "id": 174,
+    "questionText": "What is a 'treaty' in international relations?",
+    "standard": "12",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["A type of law", "A formal agreement between two or more countries", "A type of business agreement", "A type of contract"],
+    "correctAnswer": "A formal agreement between two or more countries"
+  },
+  {
+    "id": 175,
+    "questionText": "What is the 'Bill of Rights'?",
+    "standard": "12",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["A document listing the rights of citizens", "A document outlining the powers of the government", "A document outlining the powers of a business", "A document outlining the rights of a company"],
+    "correctAnswer": "A document listing the rights of citizens"
+  },
+  {
+    "id": 176,
+    "questionText": "What is 'classical conditioning'?",
+    "standard": "12",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["A type of learning in which a neutral stimulus is paired with a stimulus that elicits a response", "A type of learning that involves rewards and punishments", "A type of learning that involves observation", "A type of learning that involves reasoning"],
+    "correctAnswer": "A type of learning in which a neutral stimulus is paired with a stimulus that elicits a response"
+  },
+  {
+    "id": 177,
+    "questionText": "What is 'propaganda'?",
+    "standard": "12",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["The spread of information to promote a particular cause or viewpoint", "The spread of information to inform the public", "The spread of information to entertain the public", "The spread of information to educate the public"],
+    "correctAnswer": "The spread of information to promote a particular cause or viewpoint"
+  },
+  {
+    "id": 178,
+    "questionText": "What is 'art history'?",
+    "standard": "12",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["The study of how to create art", "The study of art from different periods and cultures", "The study of how to sell art", "The study of how to store art"],
+    "correctAnswer": "The study of art from different periods and cultures"
+  },
+  {
+    "id": 179,
+    "questionText": "What is 'cultural relativism'?",
+    "standard": "12",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["The belief that all cultures are the same", "The idea that a person's beliefs and activities should be understood in terms of their own culture", "The belief that one culture is superior to another", "The belief that culture does not matter"],
+    "correctAnswer": "The idea that a person's beliefs and activities should be understood in terms of their own culture"
+  },
+  {
+    "id": 180,
+    "questionText": "What is 'social justice'?",
+    "standard": "12",
+    "relatedStreams": ["Arts/Humanities"],
+    "options": ["The idea that everyone should be treated equally", "The idea that everyone should have the same opportunities", "The idea that everyone should have the same rights", "The idea that everyone should have equal access to wealth, opportunities, and privileges within a society"],
+    "correctAnswer": "The idea that everyone should have equal access to wealth, opportunities, and privileges within a society"
+  }
+]

@@ -1,0 +1,463 @@
+{
+  "streams": [
+    {
+      "id": "science",
+      "streamName": "Science",
+      "description": "The Science stream focuses on the study of the natural world through observation and experimentation. It covers a wide range of subjects, including Physics, Chemistry, Biology, and Mathematics, and is the foundation for careers in engineering, medicine, research, and technology.",
+      "courses": [
+        {
+          "id": "c_sci_1",
+          "courseName": "B.Tech/BE (CS, ME, EE, Civil)",
+          "prerequisites": ["Physics", "Mathematics", "Chemistry"],
+          "relatedCareers": [
+            { "id": "career_se_1", "name": "Software Engineer" },
+            { "id": "career_me_1", "name": "Mechanical Engineer" },
+            { "id": "career_ee_1", "name": "Electrical Engineer" },
+            { "id": "career_ce_1", "name": "Civil Engineer" }
+          ]
+        },
+        {
+          "id": "c_sci_2",
+          "courseName": "MBBS/BDS/BPT/Nursing/Pharmacy",
+          "prerequisites": ["Physics", "Chemistry", "Biology"],
+          "relatedCareers": [
+            { "id": "career_d_1", "name": "Doctor" },
+            { "id": "career_dt_1", "name": "Dentist" },
+            { "id": "career_pt_1", "name": "Physiotherapist" },
+            { "id": "career_n_1", "name": "Nurse" },
+            { "id": "career_p_1", "name": "Pharmacist" }
+          ]
+        },
+        {
+          "id": "c_sci_3",
+          "courseName": "B.Sc. in Physics/Chemistry/Biology/Mathematics",
+          "prerequisites": ["Physics", "Chemistry", "Mathematics", "Biology"],
+          "relatedCareers": [
+            { "id": "career_rs_1", "name": "Research Scientist" },
+            { "id": "career_la_1", "name": "Lab Analyst" },
+            { "id": "career_a_1", "name": "Academician" }
+          ]
+        },
+        {
+          "id": "c_sci_4",
+          "courseName": "B.Sc. in Biotechnology/Environmental Science/Forensic Science",
+          "prerequisites": ["Physics", "Chemistry", "Biology"],
+          "relatedCareers": [
+            { "id": "career_b_1", "name": "Biotechnologist" },
+            { "id": "career_ea_1", "name": "Environmental Analyst" },
+            { "id": "career_fs_1", "name": "Forensic Scientist" }
+          ]
+        },
+        {
+          "id": "c_sci_5",
+          "courseName": "BCA/B.Sc. in Computer Science",
+          "prerequisites": ["Mathematics"],
+          "relatedCareers": [
+            { "id": "career_sd_1", "name": "Software Developer" },
+            { "id": "career_ds_1", "name": "Data Scientist" },
+            { "id": "career_ai_1", "name": "AI Specialist" }
+          ]
+        },
+        {
+          "id": "c_sci_6",
+          "courseName": "B.Des/B.Arch",
+          "prerequisites": ["Physics", "Chemistry", "Mathematics"],
+          "relatedCareers": [
+            { "id": "career_ud_1", "name": "UX/UI Designer" },
+            { "id": "career_ar_1", "name": "Architect" }
+          ]
+        },
+        {
+          "id": "c_sci_7",
+          "courseName": "Data Science/AI courses",
+          "prerequisites": ["Mathematics", "Statistics", "Computer Science"],
+          "relatedCareers": [
+            { "id": "career_ds_1", "name": "Data Scientist" },
+            { "id": "career_ai_1", "name": "AI Specialist" }
+          ]
+        }
+      ],
+      "bestJobOpportunities": [
+        "Engineering & IT",
+        "Medical & Healthcare",
+        "Research & Academics"
+      ]
+    },
+    {
+      "id": "commerce",
+      "streamName": "Commerce",
+      "description": "The Commerce stream is centered on the study of business, finance, and economics. Students learn about the principles of accounting, management, and trade, preparing them for roles in the corporate sector, banking, entrepreneurship, and financial services.",
+      "courses": [
+        {
+          "id": "c_com_1",
+          "courseName": "B.Com (Hons)",
+          "prerequisites": ["Accountancy", "Economics", "Business Studies"],
+          "relatedCareers": [
+            { "id": "career_fa_1", "name": "Financial Analyst" },
+            { "id": "career_a_2", "name": "Accountant" },
+            { "id": "career_ca_1", "name": "Chartered Accountant (CA)" }
+          ]
+        },
+        {
+          "id": "c_com_2",
+          "courseName": "BBA",
+          "prerequisites": ["General Knowledge", "Business Studies"],
+          "relatedCareers": [
+            { "id": "career_ma_1", "name": "Management" },
+            { "id": "career_hr_1", "name": "HR" }
+          ]
+        },
+        {
+          "id": "c_com_3",
+          "courseName": "BMS",
+          "prerequisites": ["General Knowledge", "Mathematics", "Business Studies"],
+          "relatedCareers": [
+            { "id": "career_ma_1", "name": "Management" },
+            { "id": "career_mr_1", "name": "Market Researcher" },
+            { "id": "career_cs_1", "name": "Company Secretary" }
+          ]
+        },
+        {
+          "id": "c_com_4",
+          "courseName": "B.A. Economics",
+          "prerequisites": ["Mathematics", "Economics"],
+          "relatedCareers": [
+            { "id": "career_e_1", "name": "Economist" },
+            { "id": "career_a_2", "name": "Accountant" },
+            { "id": "career_fa_1", "name": "Financial Analyst" }
+          ]
+        },
+        {
+          "id": "c_com_5",
+          "courseName": "BHM",
+          "prerequisites": ["General Knowledge", "Communication Skills"],
+          "relatedCareers": [
+            { "id": "career_hm_1", "name": "Hotel Manager" },
+            { "id": "career_em_1", "name": "Event Manager" }
+          ]
+        },
+        {
+          "id": "c_com_6",
+          "courseName": "B.Des",
+          "prerequisites": ["Creative Aptitude", "General Knowledge"],
+          "relatedCareers": [
+            { "id": "career_fd_1", "name": "Fashion Designer" },
+            { "id": "career_em_1", "name": "Event Manager" }
+          ]
+        },
+        {
+          "id": "c_com_7",
+          "courseName": "5-year integrated LLB",
+          "prerequisites": ["General Knowledge", "Legal Aptitude"],
+          "relatedCareers": [
+            { "id": "career_l_1", "name": "Lawyer" },
+            { "id": "career_la_2", "name": "Legal Advisor" },
+            { "id": "career_cs_1", "name": "Company Secretary" }
+          ]
+        }
+      ],
+      "bestJobOpportunities": [
+        "Finance & Accounting",
+        "Corporate & Management",
+        "Entrepreneurship & Legal"
+      ]
+    },
+    {
+      "id": "arts",
+      "streamName": "Arts",
+      "description": "The Arts and Humanities stream explores human culture, society, and expression. It includes subjects like History, Political Science, Sociology, and Literature, providing a foundation for careers in government, education, law, journalism, and the creative arts.",
+      "courses": [
+        {
+          "id": "c_arts_1",
+          "courseName": "B.A. in History/Political Science/Sociology/Psychology/English",
+          "prerequisites": ["Strong command of language and general knowledge"],
+          "relatedCareers": [
+            { "id": "career_t_1", "name": "Teacher" },
+            { "id": "career_r_1", "name": "Researcher" },
+            { "id": "career_sw_1", "name": "Social Worker" }
+          ]
+        },
+        {
+          "id": "c_arts_2",
+          "courseName": "B.Des/BFA/Animation/Graphic Designing",
+          "prerequisites": ["Creative Aptitude", "Portfolio"],
+          "relatedCareers": [
+            { "id": "career_gd_1", "name": "Graphic Designer" },
+            { "id": "career_a_3", "name": "Animator" },
+            { "id": "career_fd_1", "name": "Fashion Designer" }
+          ]
+        },
+        {
+          "id": "c_arts_3",
+          "courseName": "B.Mus/Theatre Studies/Dance",
+          "prerequisites": ["Audition", "Relevant Skills"],
+          "relatedCareers": [
+            { "id": "career_m_1", "name": "Musician" },
+            { "id": "career_a_4", "name": "Actor" },
+            { "id": "career_d_2", "name": "Dancer" }
+          ]
+        },
+        {
+          "id": "c_arts_4",
+          "courseName": "BJMC/Bachelor in Journalism & Mass Communication",
+          "prerequisites": ["General Knowledge", "Language Skills"],
+          "relatedCareers": [
+            { "id": "career_j_1", "name": "Journalist" },
+            { "id": "career_cw_1", "name": "Content Writer" },
+            { "id": "career_e_2", "name": "Editor" }
+          ]
+        },
+        {
+          "id": "c_arts_5",
+          "courseName": "5-year integrated LLB",
+          "prerequisites": ["General Knowledge", "Legal Aptitude"],
+          "relatedCareers": [
+            { "id": "career_l_1", "name": "Lawyer" },
+            { "id": "career_la_2", "name": "Legal Advisor" }
+          ]
+        },
+        {
+          "id": "c_arts_6",
+          "courseName": "B.Ed",
+          "prerequisites": ["Bachelor's degree in a relevant subject"],
+          "relatedCareers": [
+            { "id": "career_t_1", "name": "Teacher" },
+            { "id": "career_ec_1", "name": "Educational Consultant" }
+          ]
+        }
+      ],
+      "bestJobOpportunities": [
+        "Creative & Design",
+        "Media & Communication",
+        "Education & Law"
+      ]
+    }
+  ],
+  "careers": [
+    {
+      "id": "career_se_1",
+      "careerName": "Software Engineer",
+      "description": "Designs, develops, and maintains software applications and systems. They work with code, algorithms, and data structures to create functional and efficient digital products."
+    },
+    {
+      "id": "career_me_1",
+      "careerName": "Mechanical Engineer",
+      "description": "Designs, builds, and tests mechanical and thermal devices, including machines, engines, and tools. They apply principles of physics and materials science to solve real-world problems."
+    },
+    {
+      "id": "career_ee_1",
+      "careerName": "Electrical Engineer",
+      "description": "Designs and develops electrical systems and electronic components. This includes everything from power generation and transmission to computer chips and communication networks."
+    },
+    {
+      "id": "career_ce_1",
+      "careerName": "Civil Engineer",
+      "description": "Plans, designs, and oversees the construction of public infrastructure projects, such as roads, bridges, dams, airports, and buildings."
+    },
+    {
+      "id": "career_d_1",
+      "careerName": "Doctor",
+      "description": "Diagnoses and treats illnesses, injuries, and other health conditions. They work in hospitals, clinics, or private practices to provide medical care to patients."
+    },
+    {
+      "id": "career_dt_1",
+      "careerName": "Dentist",
+      "description": "Specializes in the diagnosis, prevention, and treatment of oral health issues. They perform procedures such as fillings, extractions, and dental surgery."
+    },
+    {
+      "id": "career_pt_1",
+      "careerName": "Physiotherapist",
+      "description": "Helps patients recover from injuries, illnesses, or disabilities through physical movement and exercise. They create personalized treatment plans to restore function and mobility."
+    },
+    {
+      "id": "career_n_1",
+      "careerName": "Nurse",
+      "description": "Provides direct patient care and support to individuals and families. They work with doctors to administer treatments, monitor patient health, and educate them on wellness."
+    },
+    {
+      "id": "career_p_1",
+      "careerName": "Pharmacist",
+      "description": "Dispenses medications and provides drug information to patients. They also advise on dosage, side effects, and proper use of prescription and over-the-counter drugs."
+    },
+    {
+      "id": "career_rs_1",
+      "careerName": "Research Scientist",
+      "description": "Conducts systematic research to expand knowledge or discover new applications for existing knowledge. They work in various fields, from biology and chemistry to physics and environmental science."
+    },
+    {
+      "id": "career_la_1",
+      "careerName": "Lab Analyst",
+      "description": "Performs tests, experiments, and analyses in a laboratory setting. They collect and study samples to help with scientific research, product development, or diagnostics."
+    },
+    {
+      "id": "career_a_1",
+      "careerName": "Academician",
+      "description": "A teacher or scholar in a university or college. They are involved in teaching students, conducting research, and publishing academic papers."
+    },
+    {
+      "id": "career_b_1",
+      "careerName": "Biotechnologist",
+      "description": "Uses living organisms and biological systems to develop new products and technologies. Their work includes genetic engineering, drug development, and sustainable energy."
+    },
+    {
+      "id": "career_ea_1",
+      "careerName": "Environmental Analyst",
+      "description": "Studies and assesses environmental data to identify and manage environmental issues. They work to ensure compliance with environmental regulations and promote sustainability."
+    },
+    {
+      "id": "career_fs_1",
+      "careerName": "Forensic Scientist",
+      "description": "Applies scientific methods to analyze physical evidence in criminal investigations. They work in laboratories and provide expert testimony in court."
+    },
+    {
+      "id": "career_sd_1",
+      "careerName": "Software Developer",
+      "description": "Builds and programs software and applications. They write code, test software, and collaborate with teams to create functional and user-friendly products."
+    },
+    {
+      "id": "career_ds_1",
+      "careerName": "Data Scientist",
+      "description": "Analyzes large, complex datasets to extract meaningful insights and trends. They use programming, statistics, and machine learning to help businesses make data-driven decisions."
+    },
+    {
+      "id": "career_ai_1",
+      "careerName": "AI Specialist",
+      "description": "Works on the development and application of artificial intelligence and machine learning. They create intelligent systems that can learn, reason, and solve problems."
+    },
+    {
+      "id": "career_ud_1",
+      "careerName": "UX/UI Designer",
+      "description": "Designs user interfaces (UI) and improves the user experience (UX) of digital products. They focus on making websites and apps intuitive, efficient, and visually appealing."
+    },
+    {
+      "id": "career_ar_1",
+      "careerName": "Architect",
+      "description": "Plans, designs, and oversees the construction of buildings and other structures. They combine artistic vision with engineering principles to create functional and aesthetically pleasing spaces."
+    },
+    {
+      "id": "career_fa_1",
+      "careerName": "Financial Analyst",
+      "description": "Provides guidance on financial decisions to individuals and companies. They analyze financial data, assess investment opportunities, and create financial models."
+    },
+    {
+      "id": "career_a_2",
+      "careerName": "Accountant",
+      "description": "Manages and maintains financial records for individuals or businesses. They prepare financial statements, handle taxes, and ensure compliance with financial regulations."
+    },
+    {
+      "id": "career_ca_1",
+      "careerName": "Chartered Accountant (CA)",
+      "description": "A highly qualified professional in accounting, auditing, and taxation. CAs are responsible for managing financial accounts, advising on tax matters, and conducting audits."
+    },
+    {
+      "id": "career_ma_1",
+      "careerName": "Management",
+      "description": "Oversees the operations and a team of a business to ensure that goals are met. This includes strategic planning, resource allocation, and leading employees."
+    },
+    {
+      "id": "career_hr_1",
+      "careerName": "HR",
+      "description": "Manages the hiring, training, and employee relations for a business. They work to create a positive work environment and support the company's workforce needs."
+    },
+    {
+      "id": "career_mr_1",
+      "careerName": "Market Researcher",
+      "description": "Gathers and analyzes data on consumer behavior, market trends, and competitor activities. They provide insights that help companies develop new products and marketing strategies."
+    },
+    {
+      "id": "career_cs_1",
+      "careerName": "Company Secretary",
+      "description": "Ensures that a company complies with legal and regulatory requirements. They are responsible for corporate governance, administrative tasks, and communicating with shareholders."
+    },
+    {
+      "id": "career_e_1",
+      "careerName": "Economist",
+      "description": "Studies the production, distribution, and consumption of goods and services. They analyze economic data to forecast trends, advise on policy, and understand market behavior."
+    },
+    {
+      "id": "career_hm_1",
+      "careerName": "Hotel Manager",
+      "description": "Oversees the day-to-day operations of a hotel, including guest services, staff management, and financial planning, to ensure a high level of customer satisfaction."
+    },
+    {
+      "id": "career_em_1",
+      "careerName": "Event Manager",
+      "description": "Plans and executes events, conferences, and exhibitions. They manage budgets, coordinate vendors, and handle logistics to ensure the event runs smoothly."
+    },
+    {
+      "id": "career_fd_1",
+      "careerName": "Fashion Designer",
+      "description": "Creates original clothing, accessories, and footwear designs. They study trends, sketch designs, select materials, and oversee production to bring their creations to life."
+    },
+    {
+      "id": "career_l_1",
+      "careerName": "Lawyer",
+      "description": "Advises and represents clients in legal matters. They interpret laws, draft legal documents, and advocate for their clients in court to resolve disputes."
+    },
+    {
+      "id": "career_la_2",
+      "careerName": "Legal Advisor",
+      "description": "Provides legal counsel to individuals or organizations. They offer guidance on legal rights, obligations, and the best course of action in various situations."
+    },
+    {
+      "id": "career_t_1",
+      "careerName": "Teacher",
+      "description": "Educates students in various subjects and at different grade levels. They develop lesson plans, instruct students, and evaluate their progress."
+    },
+    {
+      "id": "career_r_1",
+      "careerName": "Researcher",
+      "description": "Conducts systematic study and investigation to establish facts and reach new conclusions. They work in various fields, from social sciences to technology and medicine."
+    },
+    {
+      "id": "career_sw_1",
+      "careerName": "Social Worker",
+      "description": "Works to improve the well-being of individuals, families, and communities. They help people cope with a wide range of challenges, including poverty, addiction, and mental health issues."
+    },
+    {
+      "id": "career_gd_1",
+      "careerName": "Graphic Designer",
+      "description": "Creates visual concepts using computer software or by hand to communicate ideas that inspire, inform, and captivate consumers. Their work includes logos, websites, and advertisements."
+    },
+    {
+      "id": "career_a_3",
+      "careerName": "Animator",
+      "description": "Creates the illusion of motion through a sequence of drawings or images. They work on movies, television shows, video games, and commercials."
+    },
+    {
+      "id": "career_m_1",
+      "careerName": "Musician",
+      "description": "Creates, performs, and records music. This can include singing, playing an instrument, or composing and arranging musical pieces."
+    },
+    {
+      "id": "career_a_4",
+      "careerName": "Actor",
+      "description": "Performs in plays, movies, or television shows. They portray characters and tell stories through dialogue and physical expression."
+    },
+    {
+      "id": "career_d_2",
+      "careerName": "Dancer",
+      "description": "Performs artistic dance professionally. They use movement to express emotions, tell stories, or create a visually stunning performance."
+    },
+    {
+      "id": "career_j_1",
+      "careerName": "Journalist",
+      "description": "Investigates and reports on news and events for newspapers, magazines, television, or digital media. Their goal is to inform the public with accurate and timely information."
+    },
+    {
+      "id": "career_cw_1",
+      "careerName": "Content Writer",
+      "description": "Creates written content for various platforms, including websites, blogs, articles, and social media. They specialize in crafting engaging and informative text for a specific audience."
+    },
+    {
+      "id": "career_e_2",
+      "careerName": "Editor",
+      "description": "Prepares written material for publication by correcting, condensing, or otherwise modifying it. They ensure that the content is clear, consistent, and error-free."
+    },
+    {
+      "id": "career_ec_1",
+      "careerName": "Educational Consultant",
+      "description": "Advises students and parents on academic planning, career choices, and university admissions. They help individuals navigate their educational path to achieve their goals."
+    }
+  ]
+}

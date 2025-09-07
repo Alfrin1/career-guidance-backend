@@ -1,0 +1,152 @@
+[
+  {
+    
+    "name": "University of Jammu",
+    "location": "Jammu, J&K",
+    "websiteLink": "https://www.jammuuniversity.ac.in",
+    "coursesOffered": [
+      { "courseName": "B.Com (Hons)", "cutoff": { "kind": "percent", "comparator": ">=", "value": 80 }, "relatedStream": "Commerce" },
+      { "courseName": "B.A. Economics", "cutoff": { "kind": "percent", "comparator": ">=", "value": 75 }, "relatedStream": "Commerce" },
+      { "courseName": "B.A. Political Science", "cutoff": { "kind": "percent", "comparator": ">=", "value": 70 }, "relatedStream": "Arts" }
+    ]
+  },
+  {
+    
+    "name": "University of Kashmir",
+    "location": "Srinagar, J&K",
+    "websiteLink": "https://www.kashmiruniversity.net",
+    "coursesOffered": [
+      { "courseName": "B.Sc. Physics/Chemistry/Maths", "cutoff": { "kind": "percent", "comparator": ">=", "value": 75 }, "relatedStream": "Science" },
+      { "courseName": "B.A. English", "cutoff": { "kind": "percent", "comparator": ">=", "value": 70 }, "relatedStream": "Arts" },
+      { "courseName": "BBA", "cutoff": { "kind": "percent", "comparator": ">=", "value": 72 }, "relatedStream": "Commerce" }
+    ]
+  },
+  {
+    
+    "name": "Islamic University of Science and Technology (IUST)",
+    "location": "Awantipora, Pulwama, J&K",
+    "websiteLink": "https://www.iust.ac.in",
+    "coursesOffered": [
+      { "courseName": "B.Tech (CS, Civil, EE)", "cutoff": { "kind": "rank", "comparator": "<=", "value": 35000 }, "relatedStream": "Science" },
+      { "courseName": "BBA", "cutoff": { "kind": "percent", "comparator": ">=", "value": 68 }, "relatedStream": "Commerce" }
+    ]
+  },
+  {
+    
+    "name": "Central University of Kashmir",
+    "location": "Ganderbal, J&K",
+    "websiteLink": "http://www.cukashmir.ac.in",
+    "coursesOffered": [
+      { "courseName": "B.Com (Hons)", "cutoff": { "kind": "percent", "comparator": ">=", "value": 78 }, "relatedStream": "Commerce" },
+      { "courseName": "B.A. Economics", "cutoff": { "kind": "percent", "comparator": ">=", "value": 74 }, "relatedStream": "Commerce" }
+    ]
+  },
+  {
+    
+    "name": "Sher-i-Kashmir Institute of Medical Sciences (SKIMS)",
+    "location": "Srinagar, J&K",
+    "websiteLink": "http://www.skims.ac.in",
+    "coursesOffered": [
+      { "courseName": "MBBS", "cutoff": { "kind": "marks", "comparator": ">=", "value": 675 }, "relatedStream": "Science" },
+      { "courseName": "B.Sc. Nursing", "cutoff": { "kind": "percent", "comparator": ">=", "value": 65 }, "relatedStream": "Science" }
+    ]
+  },
+  {
+    
+    "name": "Government Medical College Jammu",
+    "location": "Jammu, J&K",
+    "websiteLink": "http://www.gmcjammu.nic.in",
+    "coursesOffered": [
+      { "courseName": "MBBS", "cutoff": { "kind": "marks", "comparator": ">=", "value": 660 }, "relatedStream": "Science" },
+      { "courseName": "B.Sc. Nursing", "cutoff": { "kind": "percent", "comparator": ">=", "value": 62 }, "relatedStream": "Science" }
+    ]
+  },
+  {
+    
+    "name": "Government Medical College Srinagar",
+    "location": "Srinagar, J&K",
+    "websiteLink": "http://www.gmcs.ac.in",
+    "coursesOffered": [
+      { "courseName": "MBBS", "cutoff": { "kind": "marks", "comparator": ">=", "value": 655 }, "relatedStream": "Science" },
+      { "courseName": "BDS", "cutoff": { "kind": "marks", "comparator": ">=", "value": 640 }, "relatedStream": "Science" }
+    ]
+  },
+  {
+    
+    "name": "National Institute of Technology Srinagar",
+    "location": "Srinagar, J&K",
+    "websiteLink": "http://www.nitsri.ac.in",
+    "coursesOffered": [
+      { "courseName": "B.Tech (CS, ME, EE, Civil)", "cutoff": { "kind": "rank", "comparator": "<=", "value": 28000 }, "relatedStream": "Science" }
+    ]
+  },
+  {
+   
+    "name": "Cluster University of Jammu",
+    "location": "Jammu, J&K",
+    "websiteLink": "http://www.clujammu.in",
+    "coursesOffered": [
+      { "courseName": "BCA", "cutoff": { "kind": "percent", "comparator": ">=", "value": 70 }, "relatedStream": "Science" },
+      { "courseName": "B.Sc. Biotechnology", "cutoff": { "kind": "percent", "comparator": ">=", "value": 68 }, "relatedStream": "Science" }
+    ]
+  },
+  {
+    
+    "name": "Cluster University of Srinagar",
+    "location": "Srinagar, J&K",
+    "websiteLink": "http://www.cusrinagar.edu.in",
+    "coursesOffered": [
+      { "courseName": "B.Sc. Environmental Science", "cutoff": { "kind": "percent", "comparator": ">=", "value": 66 }, "relatedStream": "Science" }
+    ]
+  },
+  {
+    
+    "name": "Government Degree College Baramulla",
+    "location": "Baramulla, J&K",
+    "websiteLink": "http://www.gdcbaramulla.edu.in",
+    "coursesOffered": [
+      { "courseName": "B.A. History", "cutoff": { "kind": "percent", "comparator": ">=", "value": 65 }, "relatedStream": "Arts" },
+      { "courseName": "B.Com", "cutoff": { "kind": "percent", "comparator": ">=", "value": 70 }, "relatedStream": "Commerce" }
+    ]
+  },
+  {
+    
+    "name": "Government Degree College Anantnag",
+    "location": "Anantnag, J&K",
+    "websiteLink": "http://www.gdcanantnag.edu.in",
+    "coursesOffered": [
+      { "courseName": "B.Sc. Zoology", "cutoff": { "kind": "percent", "comparator": ">=", "value": 67 }, "relatedStream": "Science" },
+      { "courseName": "B.A. English", "cutoff": { "kind": "percent", "comparator": ">=", "value": 72 }, "relatedStream": "Arts" }
+    ]
+  },
+  {
+    
+    "name": "Government Degree College Rajouri",
+    "location": "Rajouri, J&K",
+    "websiteLink": "http://www.gdcrajouri.edu.in",
+    "coursesOffered": [
+      { "courseName": "B.Com", "cutoff": { "kind": "percent", "comparator": ">=", "value": 69 }, "relatedStream": "Commerce" },
+      { "courseName": "B.A. Sociology", "cutoff": { "kind": "percent", "comparator": ">=", "value": 64 }, "relatedStream": "Arts" }
+    ]
+  },
+  {
+    
+    "name": "Government Degree College Kathua",
+    "location": "Kathua, J&K",
+    "websiteLink": "http://www.gdckathua.com",
+    "coursesOffered": [
+      { "courseName": "B.Sc. Physics", "cutoff": { "kind": "percent", "comparator": ">=", "value": 69 }, "relatedStream": "Science" },
+      { "courseName": "B.A. Political Science", "cutoff": { "kind": "percent", "comparator": ">=", "value": 65 }, "relatedStream": "Arts" }
+    ]
+  },
+  {
+    
+    "name": "Government Degree College Poonch",
+    "location": "Poonch, J&K",
+    "websiteLink": "http://www.gdcpoonch.edu.in",
+    "coursesOffered": [
+      { "courseName": "B.Com (Hons)", "cutoff": { "kind": "percent", "comparator": ">=", "value": 74 }, "relatedStream": "Commerce" },
+      { "courseName": "B.Sc. Chemistry", "cutoff": { "kind": "percent", "comparator": ">=", "value": 71 }, "relatedStream": "Science" }
+    ]
+  }
+]
